@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://unpkg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com https://geo.api.gouv.fr https://api-adresse.data.gouv.fr; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Collections et musées auto moto en Alsace">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <meta name="theme-color" content="#8B6BB5">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://clubautomoto247.github.io/clubautomoto247/musees.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Musées auto & moto - Club AutoMoto 24/7">
+  <meta property="og:description" content="Les meilleurs musées automobile et moto en Alsace et alentours.">
+  <meta property="og:url" content="https://clubautomoto247.github.io/clubautomoto247/musees.html">
+  <meta property="og:image" content="https://clubautomoto247.github.io/clubautomoto247/assets/logo.png">
+  <meta property="og:site_name" content="Club AutoMoto 24/7">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Musées auto & moto - Club AutoMoto 24/7">
+<title>Musées - Club AutoMoto 24/7</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/common.css">
+<style>
+.page-hero-bg{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 50% 80% at 90% 50%,rgba(26,92,200,0.1),transparent)}
+.page-hero h1 span{color:#4a9fd4}
+.items-main{padding:clamp(1.2rem,2.5vw,2rem) clamp(1.5rem,5vw,4rem)}
+.items-count{font-size:0.78rem;color:var(--txt-d);margin-bottom:1rem}
+.items-count strong{color:var(--mauve-l)}
+.items-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.2rem}
+.items-list-wrap{display:flex;flex-direction:column;gap:2px}
+@media(max-width:640px){.items-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav id="main-nav">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-badge"><img src="assets/logo.png" alt="Logo" onerror="this.outerHTML='<span class=nav-badge-txt>24<br>/7</span>'"></div>
+    <div class="nav-name">Club <em>AutoMoto</em> 24/7</div>
+  </a>
+  <div class="nav-right">
+    <a href="https://www.instagram.com/club.automoto.247" target="_blank" rel="noopener" class="nav-insta">📷 Instagram</a>
+  </div>
+</nav>
+<div class="cat-nav" id="cat-nav">
+  <a href="index.html" class="cat-nav-item"><span class="cat-nav-dot" style="background:var(--orange)"></span>🏠 Accueil</a>
+  <a href="decouvrir.html" class="cat-nav-item"><span class="cat-nav-dot" style="background:var(--mauve-l)"></span>🗺️ Découvrir</a>
+  <a href="rassemblements.html" class="cat-nav-item"><span class="cat-nav-dot rasso"></span>🏁 Rassemblements</a>
+  <a href="musees.html" class="cat-nav-item active-musee"><span class="cat-nav-dot musee"></span>🏛️ Musées</a>
+  <a href="loisirs.html" class="cat-nav-item"><span class="cat-nav-dot loisir"></span>🎯 Loisirs</a>
+  <a href="professionnels.html" class="cat-nav-item"><span class="cat-nav-dot pro"></span>🧰 Pros</a>
+  <span class="cat-nav-hint" id="cat-nav-hint">›</span>
+  <a href="contact.html" class="cat-nav-item" style="margin-left:auto">✉️ Proposer</a>
+</div>
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="s-tag" style="color:#4a9fd4">Collections &amp; Expositions</div>
+  <h1>Les <span>musées</span></h1>
+  <p class="page-hero-sub">Haut-Rhin · Bas-Rhin · Belfort - collections automobiles et expositions</p>
+</div>
+
+<div class="filters-bar">
+  <div style="display:flex;align-items:center;gap:0.4rem;flex-wrap:wrap">
+    <span style="font-size:0.63rem;color:var(--txt-m);letter-spacing:0.15em;text-transform:uppercase;font-weight:600">Dept</span>
+    <button class="filter-btn on" data-f="dept" data-v="all" onclick="setF('dept','all',this)">Tous</button>
+    <button class="filter-btn" data-f="dept" data-v="68" onclick="setF('dept','68',this)">68</button>
+    <button class="filter-btn" data-f="dept" data-v="67" onclick="setF('dept','67',this)">67</button>
+    <button class="filter-btn" data-f="dept" data-v="90" onclick="setF('dept','90',this)">90</button>
+    <button class="filter-btn" data-f="dept" data-v="88" onclick="setF('dept','88',this)">88</button>
+  </div>
+  <div class="filter-sep"></div>
+  <div style="display:flex;align-items:center;gap:0.4rem">
+    <button class="filter-btn" id="btn-favs-filter" onclick="toggleFavsFilter(this)" title="Mes favoris">❤️ Favoris</button>
+  </div>
+  <div class="search-wrap">
+    <span style="color:var(--txt-m);font-size:0.82rem">🔍</span>
+    <input type="text" placeholder="Rechercher..." id="search-input" oninput="render()">
+  </div>
+  <div class="view-toggle">
+    <button class="view-btn on" onclick="setView('grid',this)" title="Grille">▦</button>
+    <button class="view-btn" onclick="setView('list',this)" title="Liste">☰</button>
+  </div>
+</div>
+
+<div class="items-main">
+  <div class="items-count" id="ev-count"></div>
+  <div id="ev-container"><div class="loading-txt">Chargement...</div></div>
+</div>
+<div class="insta-band">
+  <div class="insta-band-info">
+    <div class="insta-band-avatar">📷</div>
+    <div>
+      <div class="insta-band-name">@club.automoto.247</div>
+      <div class="insta-band-sub">Photos de rassemblements &amp; événements · Alsace</div>
+    </div>
+  </div>
+  <a href="https://www.instagram.com/club.automoto.247" target="_blank" rel="noopener" class="btn-insta-follow">📷 Suivre sur Instagram</a>
+</div>
+<div class="about-band">
+  <p><strong>Club AutoMoto 24/7</strong>, votre référence locale pour ne rater aucun rassemblement en Alsace. Fondé par <strong>Club AutoMoto 24/7</strong>, passionné de photo auto &amp; moto.</p>
+  <div class="about-sub">La passion auto &amp; moto 24h/24 et 7j/7</div>
+</div>
+<footer>
+  <div class="footer-logo">Club <em>AutoMoto</em> 24/7</div>
+  <div class="footer-links">
+    <a href="decouvrir.html">Découvrir</a>
+    <a href="rassemblements.html">Rassemblements</a>
+    <a href="musees.html">Musées</a>
+    <a href="loisirs.html">Loisirs</a>
+    <a href="professionnels.html">Pros</a>
+    <a href="https://www.instagram.com/club.automoto.247" target="_blank" rel="noopener">Instagram</a>
+  </div>
+  <div class="footer-right"><div>© 2026 Club AutoMoto 24/7 — Tous droits réservés</div><div>Creation by ThomsFR</div></div>
+
+<div class="footer-disclaimer"><span>⚠️</span><p>Club AutoMoto 24/7 ne pourra être tenu responsable en cas de modification, report ou annulation d'une manifestation, ni en cas d'erreur ou d'obsolescence des informations publiées (horaires, tarifs, adresses, etc.). Veuillez vérifier ces informations auprès des organisateurs avant de vous déplacer.</p></div>
+</footer>
+<div class="modal-overlay" id="modal-overlay" onclick="if(event.target===this)closeModal()">
+  <div class="modal"><button class="modal-close" onclick="closeModal()">✕</button><div id="modal-content"></div></div>
+</div>
+
+<script src="assets/security.js"></script>
+<script src="assets/data.js"></script>
+<script>
+let allEvents = [], view = 'grid';
+let filters = { dept: 'all' };
+let showFavsOnly = false;
+
+window.addEventListener('scroll', () =>
+  document.getElementById('main-nav').classList.toggle('scrolled', scrollY > 30), { passive: true });
+
+function setF(key, val, btn) {
+  filters[key] = val;
+  document.querySelectorAll('[data-f="' + key + '"]').forEach(b => b.classList.remove('on'));
+  btn.classList.add('on');
+  render();
+}
+
+function toggleFavsFilter(btn) {
+  showFavsOnly = !showFavsOnly;
+  btn.classList.toggle('on', showFavsOnly);
+  btn.style.color = showFavsOnly ? '#f43f5e' : '';
+  btn.style.borderColor = showFavsOnly ? 'rgba(244,63,94,0.45)' : '';
+  btn.style.background = showFavsOnly ? 'rgba(244,63,94,0.1)' : '';
+  render();
+}
+
+function setView(v, btn) {
+  view = v;
+  document.querySelectorAll('.view-btn').forEach(b => b.classList.remove('on'));
+  btn.classList.add('on');
+  render();
+}
+
+function getFiltered() {
+  const q = (document.getElementById('search-input').value || '').toLowerCase();
+  const favs = getFavs();
+  return allEvents.filter(function(e) {
+    if (e.type !== 'musee' || e.publie === false) return false;
+    if (showFavsOnly && !favs.includes(e.id)) return false;
+    if (filters.dept !== 'all' && String(e.departement) !== filters.dept) return false;
+    if (q && e.titre.toLowerCase().indexOf(q) < 0 && (e.ville||'').toLowerCase().indexOf(q) < 0) return false;
+    return true;
+  });
+}
+
+function render() {
+  const filtered = getFiltered();
+  document.getElementById('ev-count').innerHTML =
+    '<strong>' + filtered.length + '</strong> musée' + (filtered.length > 1 ? 's' : '');
+  const el = document.getElementById('ev-container');
+  if (!filtered.length) {
+    el.innerHTML = '<div class="empty-msg">Aucun musée ne correspond à ces filtres.</div>';
+    return;
+  }
+  if (view === 'grid')
+    el.innerHTML = '<div class="items-grid">' + filtered.map(museeCardHTML).join('') + '</div>';
+  else
+    el.innerHTML = '<div class="items-list-wrap">' + filtered.map(museeListHTML).join('') + '</div>';
+}
+
+function openMuseeModal(id) {
+  document.getElementById('modal-content').innerHTML = buildMuseeModal(id, allEvents);
+  document.getElementById('modal-overlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+// Fiche ouverte depuis le kiosque (deep-link ?ev=<id>&from=kiosk) :
+// URL de retour - en fermant la fiche (✕, clic hors modale, Échap ou
+// bouton), on revient au kiosque qui rouvre l'écran Musées sur la fiche.
+let kioskBackUrl = false;
+function closeModal() {
+  if (kioskBackUrl) { location.href = kioskBackUrl; return; }
+  document.getElementById('modal-overlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeModal(); });
+
+// Re-render on fav change
+function renderFavSection() { render(); }
+
+async function init() {
+  allEvents = await loadData(); window._allEvents = allEvents; render();
+  // Deep-link : musees.html?ev=<id>&from=kiosk ouvre directement la fiche
+  // musée ; si elle vient du kiosque, la fermeture y ramène.
+  const params = new URLSearchParams(location.search);
+  const evId = params.get('ev');
+  if (evId) {
+    const hit = allEvents.find(x => String(x.id) === evId && x.type === 'musee');
+    if (hit) {
+      if (params.get('from') === 'kiosk') {
+        kioskBackUrl = 'index.html?retour=musees&ev=' + encodeURIComponent(evId);
+      }
+      openMuseeModal(hit.id);
+      // bouton explicite « Retour au kiosque » dans les actions de la modale
+      if (kioskBackUrl) {
+        const acts = document.querySelector('#modal-content .modal-actions');
+        if (acts) {
+          const back = document.createElement('a');
+          back.href = kioskBackUrl;
+          back.className = 'btn-sec';
+          back.textContent = '← Retour au kiosque';
+          acts.appendChild(back);
+        }
+      }
+    }
+  }
+}
+init();
+</script>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+  <img id="lightbox-img" src="" alt="">
+</div>
+</body>
+</html>

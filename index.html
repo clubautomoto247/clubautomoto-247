@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://unpkg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com https://geo.api.gouv.fr https://api-adresse.data.gouv.fr; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="L'agenda auto & moto autour de chez toi - Haut-Rhin · Bas-Rhin · Belfort">
+  <link rel="canonical" href="https://clubautomoto247.github.io/clubautomoto247/">
+  <meta property="og:title" content="Club AutoMoto 24/7">
+  <meta property="og:description" content="L'agenda auto & moto autour de chez toi - Haut-Rhin · Bas-Rhin · Belfort">
+  <meta property="og:image" content="https://clubautomoto247.github.io/clubautomoto247/assets/logo.png">
+  <title>Club AutoMoto 24/7 - Le Kiosque</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/common.css">
+  <link rel="stylesheet" href="assets/kiosk.css">
+</head>
+<body>
+
+<!-- ── LE KIOSQUE : l'image est la seule interface ─────────── -->
+<main class="kiosk-stage">
+  <div class="kiosk-frame" id="kiosk-frame">
+    <img src="assets/images/kiosk.jpg" alt="Le kiosque Club AutoMoto 24/7 - cliquez sur les objets pour explorer le site" loading="eager">
+    <div class="kiosk-dim" id="kiosk-dim" aria-hidden="true"></div>
+    <div class="kiosk-spots">
+
+      <!-- 📦 Caisse rouge = Shops (cadre serré sur la boîte, sans la plante) -->
+      <button class="kiosk-spot" data-action="shops" data-label="Shops - les pros"
+        style="left:13.5%;top:5.5%;width:38.5%;height:13.5%" aria-label="Shops : les professionnels de la région"></button>
+
+      <!-- 🏛️ Vitrine MUSÉE AUTOMOBILE -->
+      <button class="kiosk-spot" data-action="musees" data-label="Musées"
+        style="left:47%;top:10%;width:50%;height:23%" aria-label="Les musées automobile"></button>
+
+      <!-- 🗺️ CARTE au mur -->
+      <button class="kiosk-spot" data-action="carte" data-label="Carte des événements"
+        style="left:10%;top:20%;width:32%;height:31%" aria-label="Ouvrir la carte des événements"></button>
+
+      <!-- 📔 AGENDA AUTO MOTO (carnet ouvert, cadre resserré sur le livre) -->
+      <button class="kiosk-spot" data-action="agenda" data-label="Agenda"
+        style="left:13%;top:51%;width:42.5%;height:18.5%" aria-label="L'agenda des rassemblements"></button>
+
+      <!-- ☕ Mug 24/7 : PAS de zone pour l'instant - la surprise reste intacte -->
+
+      <!-- 📷 Caméra + boîte Instagram -->
+      <button class="kiosk-spot" data-action="instagram" data-label="Instagram @club.automoto.247"
+        style="left:50%;top:61.5%;width:35%;height:21%" aria-label="Ouvrir le profil Instagram du club"></button>
+
+      <!-- 📄 FAIT TA PROPOSITION -->
+      <button class="kiosk-spot" data-action="proposition" data-label="Fait ta proposition"
+        style="left:23%;top:78%;width:37%;height:14.5%" aria-label="Formulaire de proposition d'événement"></button>
+
+      <!-- 🏁 plaque LOISIRS (circuit de Monza) -->
+      <button class="kiosk-spot" data-action="loisirs" data-label="Loisirs"
+        style="left:58%;top:80%;width:36%;height:14.5%" aria-label="La section loisirs"></button>
+
+    </div>
+
+    <!-- ── GROUPE VISION : classique + œil, empilés sous la clé à molette ──
+         Visible mais discret. Le bouton œil n'a pas de texte :
+         œil barré quand les zones sont masquées, œil ouvert sinon. -->
+    <div class="kiosk-vision" role="group" aria-label="Options d'affichage du kiosque">
+      <a class="kiosk-vbtn" href="home-classique.html" title="Retour à l'ancienne mise en page du site">
+        <span class="vico" aria-hidden="true">🗔</span><span class="vtxt">Classique</span>
+      </a>
+      <button id="kiosk-highlight" class="kiosk-vbtn kiosk-eyebtn" type="button" aria-pressed="false"
+        aria-label="Révéler ou masquer toutes les zones cliquables de l'image" title="Zones cliquables">
+        <svg class="eye eye-closed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3.2"/><path d="M5.5 4.5l13 15"/>
+        </svg>
+        <svg class="eye eye-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3.2"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</main>
+
+<!-- ── PANNEAU D'INFOS ─────────────────────────────────────── -->
+<aside class="kiosk-panel" id="kiosk-panel" aria-live="polite"></aside>
+
+<noscript>
+  <p style="text-align:center;padding:1rem">Le kiosque interactif nécessite JavaScript.
+  <a href="home-classique.html">Accéder à la version classique du site.</a></p>
+</noscript>
+
+<script src="assets/security.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/kiosk-theme.js"></script>
+<script src="assets/kiosk.js"></script>
+<script src="assets/kiosk3d.js"></script>
+</body>
+</html>
