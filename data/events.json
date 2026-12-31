@@ -16,22 +16,18 @@
       },
       {
         "label": "Tarif réduit",
-        "detail": "Étudiants, demandeurs d'emploi, porteurs du pass Education, carte invalidité, accompagnateur",
         "prix": "15€"
       },
       {
         "label": "Tarif jeune (4-17 ans)",
-        "detail": "Les mineurs doivent être accompagnés d'un adulte",
         "prix": "13€"
       },
       {
         "label": "Tarif famille",
-        "detail": "2 adultes + 2 enfants de 4 à 17 ans",
         "prix": "56€"
       },
       {
         "label": "MuseumsPass",
-        "detail": "Tarif réduit 119€ - dès le 01/01/2027 : plein 133€ / réduit 123€",
         "prix": "129€"
       }
     ],
@@ -46,7 +42,10 @@
     "flyer": "assets/images/3-flyer.jpg",
     "photos": [
       "assets/images/3-photo-1.jpg"
-    ]
+    ],
+    "tel": "",
+    "mail": "",
+    "visite": true
   },
   {
     "id": 4,
