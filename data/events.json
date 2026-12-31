@@ -80,7 +80,9 @@
     "waze": "",
     "publie": true,
     "flyer": "assets/images/4-flyer.jpg",
-    "photos": []
+    "photos": [],
+    "mail": "",
+    "visite": true
   },
   {
     "id": 5,
