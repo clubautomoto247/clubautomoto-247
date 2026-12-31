@@ -1,0 +1,5007 @@
+[
+  {
+    "id": 3,
+    "type": "musee",
+    "titre": "Musée National de l'Automobile",
+    "departement": "68",
+    "ville": "Mulhouse",
+    "adresse": "17 rue de la Mertzau, 68100 Mulhouse",
+    "accroche": "Découvrez la plus belle collection automobile du monde !",
+    "description": "Le Musée National de l'Automobile abrite la plus belle collection automobile du monde réunissant plus de 450 voitures d'exception. En 1957, les Frères Schlumpf achètent une ancienne filature de laine où ils installent quelques années plus tard l'ensemble de leur collection. Comptez environ 2h de visite.",
+    "credit_photos": "Alexis Toureau",
+    "tarifs": [
+      {
+        "label": "Plein tarif",
+        "prix": "19€"
+      },
+      {
+        "label": "Tarif réduit",
+        "detail": "Étudiants, demandeurs d'emploi, porteurs du pass Education, carte invalidité, accompagnateur",
+        "prix": "15€"
+      },
+      {
+        "label": "Tarif jeune (4-17 ans)",
+        "detail": "Les mineurs doivent être accompagnés d'un adulte",
+        "prix": "13€"
+      },
+      {
+        "label": "Tarif famille",
+        "detail": "2 adultes + 2 enfants de 4 à 17 ans",
+        "prix": "56€"
+      },
+      {
+        "label": "MuseumsPass",
+        "detail": "Tarif réduit 119€ - dès le 01/01/2027 : plein 133€ / réduit 123€",
+        "prix": "129€"
+      }
+    ],
+    "horaires": "Ouvert tous les jours même les jours fériés, sauf le 25 décembre - billetterie ferme à 16h.",
+    "horaires_lien": "https://www.musee-automobile.fr/informations-pratiques/",
+    "agenda_lien": "https://www.musee-automobile.fr/agenda/",
+    "instagram": "https://www.instagram.com/museedelautomobile/?hl=fr",
+    "facebook": "https://www.facebook.com/museedelautomobile",
+    "site": "https://www.musee-automobile.fr",
+    "waze": "https://ul.waze.com/ul?venue_id=4784606.48042664.525106&overview=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location",
+    "publie": true,
+    "flyer": "assets/images/3-flyer.jpg",
+    "photos": [
+      "assets/images/3-photo-1.jpg"
+    ]
+  },
+  {
+    "id": 4,
+    "type": "loisir",
+    "titre": "Wakalase Cernay",
+    "departement": "68",
+    "ville": "Cernay",
+    "adresse": "Zone de loisirs des étoiles, 68700 Cernay",
+    "accroche": "Adrénaline et convivialité se rencontrent",
+    "description": "Karting Électrique, 450m de piste sur 2 niveaux et 31 karts nouvelle génération - le premier karting électrique indoor du Haut-Rhin. Le complexe Wakalase Cernay ajoute une vague artificielle (surf simulateur) et un laser game nouvelle génération : trois activités sous un même toit, à 15 min de Mulhouse.",
+    "type_loisir": "Karting",
+    "tarifs": [
+      {
+        "label": "1 session",
+        "prix": "17€"
+      },
+      {
+        "label": "1 session Kart",
+        "prix": "19€"
+      },
+      {
+        "label": "2 sessions",
+        "prix": "36€"
+      }
+    ],
+    "horaires": "Lun-Ven 14h-22h · Sam 10h-0h · Dim 10h-21h (hors vacances scolaires)\nVacances scolaires : Lun-Ven 14h-22h · Sam 10h-0h · Dim 10h-21h",
+    "tel": "09 74 19 77 50",
+    "site": "https://cernay.wakalase.com/fr",
+    "instagram": "",
+    "facebook": "",
+    "waze": "",
+    "publie": true,
+    "flyer": "assets/images/4-flyer.jpg",
+    "photos": [
+      "assets/images/1775722118656-photo-1.jpg",
+      "assets/images/1775722118656-photo-2.jpg"
+    ]
+  },
+  {
+    "id": 5,
+    "type": "musee",
+    "titre": "La Grange à Bécanes",
+    "departement": "68",
+    "ville": "Bantzenheim",
+    "adresse": "8 rue du Général-de-Gaulle, 68490 Bantzenheim",
+    "accroche": "Le premier musée vivant de la moto ancienne, unique en Europe",
+    "description": "Installé dans une ancienne grange de 750 m² entièrement réhabilitée, le musée présente près de 90 modèles d'exception des années 1920 à 1960 : Ravat, Radior, Monet-Goyon, Terrot, Libéria, Hercules… Issu de la donation de Raymond Lemoine - 90 motocyclettes anciennes offertes à la commune - il abrite notamment une collection complète de motos Ravat, fabriquées à Saint-Étienne entre 1923 et 1958. Scénographie immersive, chicane « Tous motards » pour enfourcher une bécane d'époque, atelier et réserve ouverts au public. Ouvert chaque année du 1er week-end d'avril au dernier week-end d'octobre - réservation obligatoire par mail.",
+    "tarifs": [
+      {
+        "label": "Enfants de moins de 9 ans",
+        "prix": "Gratuit"
+      },
+      {
+        "label": "Plein tarif",
+        "detail": "Adultes dès 17 ans",
+        "prix": "5€"
+      },
+      {
+        "label": "Tarif réduit",
+        "detail": "Enfants 9-16 ans, carte famille nombreuse, demandeurs d'emploi, étudiants",
+        "prix": "3,5€"
+      },
+      {
+        "label": "Tarif famille",
+        "detail": "2 adultes et 2 enfants",
+        "prix": "12€"
+      },
+      {
+        "label": "Tarif groupe",
+        "detail": "Dès 10 personnes : adultes 3,5€ - enfants 2,5€ - visite guidée 6€",
+        "prix": "dès 2,5€"
+      }
+    ],
+    "horaires": [
+      {
+        "jour": "Lundi",
+        "ferme": true
+      },
+      {
+        "jour": "Mardi",
+        "ouverture": "14:00",
+        "fermeture": "17:00"
+      },
+      {
+        "jour": "Mercredi",
+        "ouverture": "14:00",
+        "fermeture": "17:00"
+      },
+      {
+        "jour": "Jeudi",
+        "ouverture": "14:00",
+        "fermeture": "17:00"
+      },
+      {
+        "jour": "Vendredi",
+        "ouverture": "14:00",
+        "fermeture": "17:00"
+      },
+      {
+        "jour": "Samedi",
+        "ouverture": "14:00",
+        "fermeture": "17:00"
+      },
+      {
+        "jour": "Dimanche",
+        "ouverture": "14:00",
+        "fermeture": "17:00"
+      }
+    ],
+    "tel": "03 89 26 23 36",
+    "mail": "lagrangeabecanes@mulhouse-alsace.fr",
+    "site": "https://www.bantzenheim.fr/Decouvrir/Musee-moto-Grange-Becanes.html",
+    "instagram": "",
+    "facebook": "",
+    "waze": "https://ul.waze.com/ul?venue_id=4915678.49222318.20307481&overview=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location",
+    "publie": true,
+    "flyer": "assets/images/5-flyer.jpg",
+    "photos": [
+      "assets/images/5-photo-1.jpg"
+    ]
+  },
+  {
+    "id": 11,
+    "type": "musee",
+    "titre": "Conservatoire des Transports de Wissembourg",
+    "departement": "67",
+    "ville": "Wissembourg",
+    "adresse": "Espace Euromobile, Z.I. Est, rue du Fort Saint-Rémy, 67160 Wissembourg",
+    "accroche": "Près de 200 autocars et véhicules de collection aux portes de la cité médiévale de Wissembourg",
+    "description": "Le Musée Conservatoire des Transports est un conservatoire privé créé et géré par l'association Autocars Anciens de France (AAF), installé dans l'Espace Euromobile aux portes de la belle ville médiévale de Wissembourg. Sa collection privée réunit près de 200 véhicules : autocars, autobus, camions, voitures, calèches... L'état de chacun reflète « sa vie » : parfois aptes à circuler, parfois en sortie de garage, parfois en épave. La collection est accessible à la visite sous réserve d'être membre de l'association - une carte sympathisant (2 accès) est disponible à l'accueil. Des animations toute l'année : rencontres mensuelles de véhicules de collection le 1er dimanche du mois, bourses d'échanges, rassemblements thématiques, journées transfrontalières, marché aux puces.",
+    "credit_photos": "Autocars Anciens de France",
+    "tarifs": [
+      {
+        "label": "Carte sympathisant",
+        "detail": "2 accès au Conservatoire dans les 3 mois suivant l'achat, disponible à l'accueil du Conservatoire",
+        "prix": "10€"
+      },
+      {
+        "label": "Carte membre actif",
+        "detail": "Accès libre à l'année",
+        "prix": "35€/an"
+      },
+      {
+        "label": "Visite guidée (groupes)",
+        "detail": "Groupes dès 15 personnes, toute l'année sur réservation préalable, commentaire en français, allemand ou anglais",
+        "prix": "60€"
+      }
+    ],
+    "horaires": "Ouvert tous les dimanches et jours fériés français et allemands de 10h à 18h (en continu), du 1er dimanche d'avril au 1er dimanche de novembre. Visites de groupes (dès 15 personnes) toute l'année sur réservation préalable. Saison 2027 : réouverture le dimanche 4 avril (10h-18h), fermeture le 7 novembre.",
+    "tel": "06 70 82 02 10",
+    "mail": "contact@asso-aaf.fr",
+    "site": "https://autocarsanciensdefrance.fr",
+    "instagram": "",
+    "facebook": "https://www.facebook.com/ConservatoiredesTransportsWissembourg",
+    "waze": "https://www.waze.com/ul?q=Espace+Euromobile%2C+rue+du+Fort+Saint-R%C3%A9my%2C+67160+Wissembourg",
+    "publie": true,
+    "flyer": "assets/images/11-flyer.jpg",
+    "photos": [
+      "assets/images/11-photo-1.jpg",
+      "assets/images/11-photo-2.jpg"
+    ]
+  },
+  {
+    "id": 6,
+    "type": "loisir",
+    "titre": "BattleKart Mulhouse",
+    "departement": "68",
+    "ville": "Wittenheim",
+    "adresse": "ZAC du Carreau Anna, Route du Florival, 68270 Wittenheim",
+    "accroche": "Karting réalité mixte : la course dont vous êtes le héros",
+    "description": "BattleKart mêle karting et réalité mixte : des karts électriques équipés de projecteurs et de capteurs transforment le circuit de 2 200 m² en jeu géant - pièges, pièces à collecter, adversaires virtuels... Sessions de 15 minutes (embarquement et débarquement compris), de 2 à 12 joueurs par session. Aucun âge minimum, mais il faut mesurer au moins 1,45 m pour jouer. Le complexe est aussi LoisiGames (réalité mixte, arcade).",
+    "type_loisir": "Réalité mixte",
+    "tarifs": [
+      {
+        "label": "1ère session (15 min)",
+        "detail": "par personne",
+        "prix": "22€"
+      },
+      {
+        "label": "2ème session",
+        "prix": "17€"
+      },
+      {
+        "label": "Sessions suivantes",
+        "prix": "15€"
+      },
+      {
+        "label": "Anniversaires (formules LoisiGames)",
+        "detail": "dès 18€ - Immersion, Pilote ou Aventure",
+        "prix": "18€"
+      }
+    ],
+    "tel": "+33 6 51 28 74 44",
+    "mail": "info@mulhouse.battlekart.com",
+    "site": "https://battlekart.com/fr/mulhouse",
+    "instagram": "https://www.instagram.com/loisigameswittenheim/",
+    "facebook": "https://www.facebook.com/profile.php?id=61568151279412",
+    "waze": "https://www.waze.com/ul?q=BattleKart%2C%20Route%20du%20Florival%2C%2068270%20Wittenheim",
+    "publie": true,
+    "flyer": "assets/images/6-flyer.jpg",
+    "photos": [],
+    "horaires": "Périodes scolaires : Mer 14h-21h · Jeu 16h-21h · Ven 16h-1h · Sam 13h30-1h · Dim 14h-20h (Lun-Mar fermé)\nVacances scolaires : Lun-Mer 14h-21h · Jeu 14h-22h · Ven 14h-1h · Sam 13h30-1h · Dim 14h-20h"
+  },
+  {
+    "id": 8,
+    "type": "professionnel",
+    "titre": "DriftShop",
+    "departement": "68",
+    "ville": "Berrwiller",
+    "adresse": "4 rue de la Mine, 68500 Berrwiller",
+    "accroche": "Pièces sport et tuning : le géant de la commande en ligne",
+    "description": "DriftShop équipe les passionnés de sport et de drift : échappements, suspensions, freins, admissibles, jantes et pièces tuning au meilleur prix. Le showroom de Berrwiller est fermé depuis septembre 2024 - toute l'activité passe par la boutique en ligne, disponible 24h/24.",
+    "type_pro": "Pièces & Tuning",
+    "tel": "03 67 10 19 75",
+    "site": "https://www.driftshop.fr",
+    "instagram": "",
+    "facebook": "",
+    "waze": "https://www.waze.com/ul?q=DriftShop+Berrwiller",
+    "publie": true,
+    "flyer": "assets/images/8-flyer.jpg",
+    "photos": [],
+    "horaires": "Boutique en ligne 24h/24, 7j/7\nShowroom de Berrwiller fermé (depuis septembre 2024)"
+  },
+  {
+    "id": 9,
+    "type": "professionnel",
+    "titre": "Équip'Raid",
+    "departement": "68",
+    "ville": "Mulhouse",
+    "adresse": "145 rue de l'Île Napoléon, 68100 Mulhouse",
+    "accroche": "L'équipement raid et 4x4, de l'atelier au voyage",
+    "description": "Équip'Raid accompagne les raiders et les conducteurs de 4x4 : équipement et aménagement de véhicules (caissons, protection, éclairage, récupération), atelier de préparation raid et rally, et agence voyages Equip'Raid Voyages pour préparer vos expéditions sur mesure.",
+    "type_pro": "Équipement 4x4",
+    "tel": "03 89 61 90 88",
+    "mail": "vpc@equip-raid.fr",
+    "site": "https://www.equip-raid.fr",
+    "instagram": "",
+    "facebook": "",
+    "waze": "https://www.waze.com/ul?q=Equip%27Raid+Mulhouse",
+    "publie": true,
+    "flyer": "assets/images/9-flyer.jpg",
+    "photos": [],
+    "horaires": "Magasin : Lun-Ven 9h-12h et 14h-18h · Sam 9h-12h\nAgence voyages : Lun-Ven 9h-12h et 14h-18h (sur rendez-vous)"
+  },
+  {
+    "id": 10,
+    "type": "professionnel",
+    "titre": "Circuit de l'Anneau du Rhin",
+    "departement": "68",
+    "ville": "Biltzheim",
+    "adresse": "Circuit de l'Anneau du Rhin, 68127 Biltzheim",
+    "accroche": "Stages de pilotage, conduite sportive et formation",
+    "description": "Le Circuit de l'Anneau du Rhin propose un tracé loisir de 4,0 km, des variantes compétition (3,7 et 3,0 km) et un tracé d'entraînement de 1,1 km. Stages de pilotage dès 200€ avec multivolant (Formule 1, moto...), formation F4, cours de conduite sportive pour particuliers et entreprises.",
+    "type_pro": "Circuit & Stages",
+    "tarifs": [
+      {
+        "label": "Stage de pilotage",
+        "detail": "Multivolant : Formule 1, moto...",
+        "prix": "dès 200€"
+      }
+    ],
+    "site": "https://www.anneaudurhin.com",
+    "instagram": "",
+    "facebook": "",
+    "waze": "https://www.waze.com/ul?q=Circuit+Anneau+du+Rhin",
+    "publie": true,
+    "flyer": "assets/images/10-flyer.jpg",
+    "photos": [],
+    "horaires": "Tribune spectateurs : Lun-Dim 8h-19h30 (entrée gratuite)\nBureaux / résa stages : Mar 10h-13h · Mer-Ven 14h-17h30 (par mail)\nAccès pistes : 9h-12h30 et 13h30-17h (16h en nov-déc-fév)"
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Japan Car Night",
+    "departement": "68",
+    "ville": "Issenheim",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-04-11",
+        "heureDebut": "18:00",
+        "heureFin": "01:00",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": ""
+      },
+      {
+        "date": "2026-10-24",
+        "heureDebut": "18:00",
+        "heureFin": "01:00",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": "assets/images/1775721935791-dates20261024-theme_photo.jpg"
+      }
+    ],
+    "date": "2026-04-11",
+    "heureDebut": "18:00",
+    "heureFin": "01:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "JDM et de culture automobile japonaise",
+    "localisation_detail": "American x Design 34 Rue de l'Industrie, 68500 Issenheim, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/issenheim/american-x-design?navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location&to=place.ChIJ2QIWUgB5kUcR8A2A65vcgoI",
+    "site": "",
+    "mail": "AXDBAR@OUTLOOK.FR",
+    "tel": "03 56 98 00 60",
+    "organisateur": "Quentin.R2LT",
+    "recurrence": "",
+    "instagram": [
+      "https://www.instagram.com/quentin.r2lt/,https://www.instagram.com/americanxdesign/?locale=fr_FR,https://www.instagram.com/americanxdesign/?locale=fr_FR",
+      "https://www.instagram.com/americanxdesign/?locale=fr_FR"
+    ],
+    "facebook": "https://www.facebook.com/p/American-X-Design-100095470800598/?paipv=0&eav=AfYXzQxipsEZjL7QubQtDz_aLRXalEMLzVWPNz3qR0-QVft9HNzWPkL5FA4j-KnCgU4&_rdr",
+    "important": "Il y aura aussi un parking multimarque",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "https://www.instagram.com/clemfood_/",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": true,
+    "afterwork_dj_detail": "https://www.instagram.com/joeressagne/",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": true,
+    "flyer": "assets/images/1775721935791-flyer.jpg",
+    "photos": [
+      "assets/images/1775722118656-photos-1.jpg"
+    ],
+    "id": 1775721935791
+  },
+  {
+    "type": "rassemblement",
+    "titre": "American X Design",
+    "departement": "68",
+    "ville": "Issenheim",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2027-01-03",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-01-10",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-01-17",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-01-24",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-01-31",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-02-07",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-02-14",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-02-21",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-02-28",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-03-07",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-03-14",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-03-21",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-03-28",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-04-04",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-04-11",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-04-18",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-04-25",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-05-02",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-05-09",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-05-16",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-05-23",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-05-30",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-06-06",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-06-13",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-06-20",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-06-27",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-07-04",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-07-11",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-07-18",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-07-25",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-01",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-08",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-15",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-22",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-29",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-09-05",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-09-12",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-09-19",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-09-26",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-03",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-10",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-17",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-24",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-31",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-11-07",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-11-14",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-11-21",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-11-28",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-12-05",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-12-12",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-12-19",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-12-26",
+        "heureDebut": "10:00",
+        "heureFin": "21:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2027-01-03",
+    "heureDebut": "10:00",
+    "heureFin": "21:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "",
+    "localisation_detail": "American x Design 34 Rue de l'Industrie, 68500 Issenheim, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/issenheim/american-x-design?navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location&to=place.ChIJ2QIWUgB5kUcR8A2A65vcgoI",
+    "site": "",
+    "mail": "AXDBAR@OUTLOOK.FR",
+    "tel": "",
+    "organisateur": "American X Design",
+    "recurrence": "Tous les dimanches",
+    "instagram": "https://www.instagram.com/americanxdesign/?locale=fr_FR",
+    "facebook": "https://www.facebook.com/p/American-X-Design-100095470800598/?paipv=0&eav=AfYXzQxipsEZjL7QubQtDz_aLRXalEMLzVWPNz3qR0-QVft9HNzWPkL5FA4j-KnCgU4&_rdr",
+    "important": "",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "Buvette sur place (restauration possible en fonction de l’organisation)",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": true,
+    "flyer": "assets/images/1775722118656-flyer.jpg",
+    "photos": [
+      "assets/images/1775722118656-photos-1.jpg",
+      "assets/images/1775722118656-photos-2.jpg"
+    ],
+    "id": 1775722118656,
+    "instagram_label": "Instagram - American X Design",
+    "facebook_label": "Facebook - American X Design"
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rassemblement Mensuel du Centre Alsace",
+    "departement": "67",
+    "ville": "Sélestat",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-04-12",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-04-12",
+    "heureDebut": "10:00",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "",
+    "localisation_detail": "Châtenois France",
+    "waze": "https://www.waze.com/fr/live-map/directions/chatenois-grand-est-fr?to=place.ChIJ02Ldkv9akUcRwF05mrlfCgQ",
+    "site": "",
+    "mail": "aveca.alsace@gmail.com",
+    "tel": "",
+    "organisateur": "Amicale des véhicules d'Epoque du Centre Alsace",
+    "recurrence": "chaque 2e dimanche du mois",
+    "instagram": "",
+    "facebook": "https://www.facebook.com/AutoRetroOhnenheim/?locale=fr_FR",
+    "important": "Le rassemblement mensuel aux Tanzmatten est exceptionnellement déplacé à Chatenois en raison de la bourse auto 🚗 !",
+    "focus": "",
+    "restauration": false,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1775722385052-flyer.jpg",
+    "photos": [
+      "assets/images/1775722385052-photos-1.jpg"
+    ],
+    "id": 1775722385052
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Le Trident",
+    "departement": "68",
+    "ville": "Mulhouse",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-04-12",
+        "heureDebut": "10:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-05-10",
+        "heureDebut": "10:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-06-14",
+        "heureDebut": "10:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-07-12",
+        "heureDebut": "10:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-08-09",
+        "heureDebut": "10:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-09-13",
+        "heureDebut": "10:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-10-11",
+        "heureDebut": "10:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-11-08",
+        "heureDebut": "10:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-04-12",
+    "heureDebut": "10:00",
+    "heureFin": "13:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "",
+    "localisation_detail": "Le Trident Rue Paul Cézanne, 32, Mulhouse, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/le-trident-rue-paul-cezanne-32-mulhouse?navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location&to=place.w.4784605.47780518.17626664",
+    "site": "",
+    "mail": "didier@escal.fr",
+    "tel": "0608914761",
+    "organisateur": "FVA Mulhouse",
+    "recurrence": "tous les 2e dimanche de chaque mois de Mars à Novembre inclus",
+    "instagram": "https://www.instagram.com/fans_des_vehicules_anciens/",
+    "facebook": "https://www.facebook.com/RDVmensuelDeMulhouseAuTrident/?locale=fr_FR",
+    "important": "",
+    "focus": "",
+    "restauration": false,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": true,
+    "flyer": "assets/images/1775722708291-flyer.jpg",
+    "photos": [
+      "assets/images/1775722708291-photos-1.jpg"
+    ],
+    "id": 1775722708291
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rendez Vous Mensuel de Voitures Anciennes à Soultz sous Forêts",
+    "departement": "67",
+    "ville": "Soultz-sous-Forêts",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-04-12",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-04-12",
+    "heureDebut": "10:00",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "être en règle avec son véhicule et respecter le code de la route",
+    "localisation_detail": "2 Rue Georges Chretien Rosentritt 67250 Soultz-sous-Forêts, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/soultz-sous-forets/2-rue-georges-chretien-rosentritt?to=place.ChIJF_IayfjtlkcRPDvLne1zCxI",
+    "site": "",
+    "mail": "pilgram.francois@orange.fr",
+    "tel": "03 88 80 63 84",
+    "organisateur": "F. Pilgram et F. Acker",
+    "recurrence": "Les 2èmes Dimanche du mois, d'Avril à Octobre",
+    "instagram": "",
+    "facebook": "",
+    "important": "",
+    "focus": "",
+    "restauration": false,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1775723156340-flyer.jpg",
+    "photos": [],
+    "id": 1775723156340
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Cars & Coffee Strasbourg Centre",
+    "departement": "67",
+    "ville": "Strasbourg",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-04-12",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-04-12",
+    "heureDebut": "09:00",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "Gentleman driver ou jeune passionné, en voiture ancienne ou supercar, venez échanger autour d’un café - croissant sur la terrasse du P3 Wilson , rue des Halles à Strasbourg. ",
+    "localisation_detail": "Parcus + Parking Halles P3 Wilson 17 Rue des Halles, 67000 Strasbourg, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/strasbourg/parcus-+-parking-halles-p3-wilson?to=place.ChIJ_WCUoDXIlkcR3XQFNMYpZNM",
+    "site": "",
+    "mail": "ludovic67509@gmail.com",
+    "tel": "07 88 70 11 69 ",
+    "organisateur": "Conserveraitoire des transports, aerostradale, Motora group - Ludovic",
+    "recurrence": "",
+    "instagram": "",
+    "facebook": "https://www.facebook.com/people/Les-dimanches-Motora-Cars-Coffee-Strasbourg-Centre/61573259815461/",
+    "important": "Inscription des véhicules sur le lien suivant: https://www.motora-group.com/dimanche-motora/strasbourg",
+    "focus": "Accès à la terrasse qui se trouve au dernier étage du parking soumis aux tarifs d’une durée de stationnement classique. ",
+    "restauration": true,
+    "restauration_detail": "Formule à 5€: café, croissant ou pain au chocolat et jus de fruit.",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1775723565355-flyer.jpg",
+    "photos": [
+      "assets/images/1775723565355-photos-1.jpg"
+    ],
+    "id": 1775723565355
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Bmw motorsport club Alsace",
+    "departement": "68",
+    "ville": "Sausheim",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-04-12",
+        "heureDebut": "09:30",
+        "heureFin": "17:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-04-12",
+    "heureDebut": "09:30",
+    "heureFin": "17:00",
+    "vehicules": [
+      "Voitures"
+    ],
+    "vehicules_anciens": false,
+    "vehicules_modernes": false,
+    "vehicules_detail": "Près de 100 ///M attendues dans une ambiance conviviale et passionnée !",
+    "localisation_detail": "",
+    "waze": "",
+    "site": "",
+    "mail": "",
+    "tel": "",
+    "organisateur": "bmw_motorsport_club_alsace",
+    "recurrence": "",
+    "instagram": "",
+    "facebook": "",
+    "important": "🚨 INSCRIPTION OBLIGATOIRE (places limitées) Exposants ou visiteurs, ne tardez pas : 👉 https://bmw-motorsport-club-alsace.fr/evenements-du-club-ouvert-a-tous/",
+    "focus": "⚠️ Important :\nÉvénement déclaré – burn / drift strictement interdits\n\n🤝 Avec le soutien de nos partenaires :\n@bmwhessautomobile @quantumfrance @americanxdesign @cell.carmedia",
+    "restauration": true,
+    "restauration_detail": "Food Truck",
+    "show": true,
+    "show_detail": "🔥 AU PROGRAMME : • Mur ///M pour des photos uniques de ta voiture 📸 • Photographe présent toute la journée • Passage au banc de puissance (COMPLET) • Tombola exceptionnelle 🎁 👉 À gagner : BMW ART CAR #20 Julie Mehretu + bon d’achat de 100€ • Restauration sur place (food truck) 🍔 • Présence de passionnés venus de toute la France et de Suisse 🇫🇷🇨🇭 • Et d’autres surprises…",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1775726357858-flyer.jpg",
+    "photos": [
+      "assets/images/1775726357858-photos-1.jpg"
+    ],
+    "id": 1775726357858
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Exposition Formule 1",
+    "departement": "68",
+    "ville": "Mulhouse",
+    "tarif": "payant",
+    "dates": [
+      {
+        "date": "2026-04-11",
+        "heureDebut": "10:00",
+        "heureFin": "18:00",
+        "dateFin": "2026-11-01"
+      }
+    ],
+    "date": "2026-04-11",
+    "heureDebut": "10:00",
+    "heureFin": "18:00",
+    "vehicules": [
+      "Voitures"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": " Symbole de vitesse, d’innovation et de légende, la Formule 1 s’invite au Musée National de l’Automobile – Collection Schlumpf de Mulhouse, dans le cadre d’une exposition d’envergure.  Née en 1950, la Formule 1 est à la fois un championnat sportif, un laboratoire technologique et un mythe populaire mondial. Elle incarne plus de 70 ans d’innovations mécaniques, aérodynamiques et humaines qui ont profondément marqué l’histoire de l’automobile et notre rapport à la performance, à la vitesse et à la technologie. Du 11 avril au 1er novembre 2026, découvrez l'exposition \"Formule 1\" au Musée National de l'Automobile. L’exposition présentera environ cinquante monoplaces emblématiques, couvrant l’ensemble de l’histoire de la Formule 1, des origines aux années contemporaines. Parmi les grandes périodes abordées :      Les pionniers (années 1950) : Alfa Romeo, Maserati, Ferrari – l’âge héroïque de la discipline.      Les années 1960–1970 : révolution des châssis, moteurs arrière, premières grandes évolutions aérodynamiques.      Les années 1980–1990 : ère des moteurs turbo, domination technologique, professionnalisation extrême.      La Formule 1 moderne : sécurité, hybridation, aérodynamique avancée et data.  Au-delà des monoplaces, l’exposition présentera une sélection d’objets historiques et symboliques, ayant appartenu à tous les plus grands champions tels que Lewis Hamilton, Michael Schumacher, Max Verstappen et bien d’autres : casques et combinaisons, trophées, documents d’époque (photographies, licences, correspondances), éléments graphiques et dispositifs audiovisuels issus d’archives officielles. Découvrez comment la Formule 1 s’est construite, pourquoi elle fascine toujours, et en quoi elle a transformé l’automobile moderne. Exposition indépendante, non affiliée à la marque Formule 1.",
+    "localisation_detail": "Musée National de l'Automobile, collection Schlumpf 17 Rue de la Mertzau, 68100 Mulhouse, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/mulhouse/musee-national-de-lautomobile,-collection-schlumpf?to=place.ChIJ7RcBPWSbkUcRk8VEFPaJIZo",
+    "site": "https://www.musee-automobile.fr/",
+    "mail": "info@museedelauto.org",
+    "tel": "+33 3 89 33 23 21",
+    "organisateur": "Musée National de l'Autombile",
+    "recurrence": "",
+    "instagram": "https://www.instagram.com/museedelautomobile/?hl=fr",
+    "facebook": "https://www.facebook.com/museedelautomobile",
+    "important": "",
+    "focus": "",
+    "restauration": false,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1775905386853-flyer.jpg",
+    "photos": [
+      "assets/images/1775905386853-photos-1.jpg"
+    ],
+    "id": 1775905386853
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rendez-vous Mensuel Tako 68",
+    "departement": "68",
+    "ville": "Cernay",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-04-19",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-05-17",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-06-21",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-07-19",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-08-16",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-09-20",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-10-18",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-04-19",
+    "heureDebut": "09:30",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "",
+    "localisation_detail": "Garage Courtois 18 Fbg de Belfort, 68700 Cernay, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/cernay/garage-courtois?to=place.ChIJZyiyICOBkUcRShj_OySERLE",
+    "site": "https://club-tako-68.e-monsite.com/",
+    "mail": "tako.68@orange.fr",
+    "tel": "06 16 96 48 44 ",
+    "organisateur": "Tako 68",
+    "recurrence": "3eme dimanche du mois de Mars à Octobre",
+    "instagram": "https://www.instagram.com/tako.68",
+    "facebook": "https://www.facebook.com/tako68cernay",
+    "instagram_label": "Instagram - Tako 68",
+    "important": "",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": true,
+    "flyer": "assets/images/1776144496319-flyer.jpg",
+    "photos": [
+      "assets/images/1776144496319-photos-1.jpg"
+    ],
+    "id": 1776144496319,
+    "facebook_label": "Facebook - Tako 68"
+  },
+  {
+    "type": "rassemblement",
+    "titre": "L’Art du Drift",
+    "departement": "68",
+    "ville": "Mulhouse",
+    "tarif": "payant",
+    "dates": [
+      {
+        "date": "2026-04-18",
+        "heureDebut": "11:30",
+        "heureFin": "18:00",
+        "dateFin": "2026-04-18"
+      },
+      {
+        "date": "2026-04-19",
+        "heureDebut": "10:00",
+        "heureFin": "18:00",
+        "dateFin": "2026-04-19"
+      }
+    ],
+    "date": "2026-04-18",
+    "heureDebut": "11:30",
+    "heureFin": "18:00",
+    "vehicules": [],
+    "vehicules_anciens": false,
+    "vehicules_modernes": false,
+    "vehicules_detail": " Pour la première fois, le Musée National de l’Automobile ouvre son autodrome à un événement 100 % Drift.  Un lieu mythique ouvre ses portes à une discipline encore peu vue ici avec une envie simple : partager le drift autrement. Les 18 & 19 avril 2026, l’Autodrome du Musée National de l’Automobile accueille démonstrations de drift, rencontres, ambiance conviviale et concert le samedi soir. Une première édition pensée comme une expérience humaine, accessible à tous et authentique, au croisement de l’automobile et de la culture.",
+    "localisation_detail": "Musée National de l'Automobile, collection Schlumpf 17 Rue de la Mertzau, 68100 Mulhouse, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/mulhouse/musee-national-de-lautomobile,-collection-schlumpf?to=place.ChIJ7RcBPWSbkUcRk8VEFPaJIZo",
+    "site": "https://www.musee-automobile.fr/agenda/evenement-dans-votre-musee/?event=48557225",
+    "mail": "",
+    "tel": "",
+    "organisateur": "L'Art du Drift",
+    "recurrence": "",
+    "instagram": "https://www.instagram.com/l.art.du.drift/?__pwa=1#,https://www.instagram.com/museedelautomobile/?__pwa=1#,https://www.instagram.com/museedelautomobile/?__pwa=1#",
+    "facebook": "https://www.instagram.com/museedelautomobile/?__pwa=1#",
+    "important": "",
+    "focus": "Billetterie :\nhttps://my.weezevent.com/lart-du-drift-2026?utm_source=ig&utm_medium=social&utm_content=link_in_bio",
+    "restauration": true,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": true,
+    "afterwork_dj_detail": "Concert",
+    "animations": true,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1776199246244-flyer.jpg",
+    "photos": [
+      "assets/images/1776199246244-photos-1.jpg"
+    ],
+    "id": 1776199246244,
+    "instagram_label": "Instagram - L'art du Drift",
+    "facebook_label": "Instagram - Musée de l'automobile"
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rencard des Amis du Musée",
+    "departement": "68",
+    "ville": "Mulhouse",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-03-01",
+        "heureDebut": "09:00",
+        "heureFin": "11:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-04-05",
+        "heureDebut": "09:00",
+        "heureFin": "11:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-05-03",
+        "heureDebut": "09:00",
+        "heureFin": "11:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-06-07",
+        "heureDebut": "09:00",
+        "heureFin": "11:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-07-05",
+        "heureDebut": "09:00",
+        "heureFin": "11:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-08-02",
+        "heureDebut": "09:00",
+        "heureFin": "11:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-09-06",
+        "heureDebut": "09:00",
+        "heureFin": "11:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-10-04",
+        "heureDebut": "09:00",
+        "heureFin": "11:30",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-03-01",
+    "heureDebut": "09:00",
+    "heureFin": "11:30",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "Nous souhaitons réserver ce rassemblement aux véhicules de plus de 45 ans, donc immatriculés avant le 31/12/1980.",
+    "localisation_detail": "Musée National de l'Automobile, collection Schlumpf 17 Rue de la Mertzau, 68100 Mulhouse, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/mulhouse/musee-national-de-lautomobile,-collection-schlumpf?to=place.ChIJ7RcBPWSbkUcRk8VEFPaJIZo",
+    "site": "https://www.musee-automobile.fr/les-amis-du-musee/",
+    "mail": "",
+    "tel": "+33 6 36 96 19 13",
+    "organisateur": "Les amis du musée",
+    "recurrence": "chaque premier dimanche du mois de mars à octobre",
+    "instagram": "",
+    "facebook": "",
+    "important": "",
+    "focus": "",
+    "restauration": false,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1776199757878-flyer.jpg",
+    "photos": [
+      "assets/images/1776199757878-photos-1.jpg"
+    ],
+    "id": 1776199757878
+  },
+  {
+    "type": "rassemblement",
+    "titre": "R4D",
+    "departement": "68",
+    "ville": "Guebwiller",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-03-22",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-04-26",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-05-24",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-06-28",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-07-26",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-08-23",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-09-27",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-10-25",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-03-22",
+    "heureDebut": "09:00",
+    "heureFin": "13:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "véhicules anciens, d’au moins 30 ans",
+    "localisation_detail": "Place de l'Hôtel de ville 68500 Guebwiller, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/guebwiller/place-de-lhotel-de-ville?to=place.EjJQbC4gZGUgbCdIw7R0ZWwgZGUgdmlsbGUsIDY4NTAwIEd1ZWJ3aWxsZXIsIEZyYW5jZSIuKiwKFAoSCZMBWTTqfpFHEZNrsN6FlMDmEhQKEglTYqUKw36RRxEe72JcYdOLsQ",
+    "site": "",
+    "mail": "r4dguebwiller@gmail.com",
+    "tel": "06 45 75 47 05",
+    "organisateur": " R4D - Muller François",
+    "recurrence": "chaque 4e dimanche du mois de mars à octobre",
+    "instagram": "",
+    "facebook": "https://www.facebook.com/people/Rassemblement-du-quatri%C3%A8me-dimanche/100054536826213/",
+    "important": "",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "Buvette et petite restauration sur place.",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": true,
+    "flyer": "assets/images/1776201311416-flyer.jpg",
+    "photos": [
+      "assets/images/1776201311416-photos-1.jpg",
+      "assets/images/1776201311416-photos-2.jpg"
+    ],
+    "id": 1776201311416,
+    "facebook_label": "Facebook - R4D"
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rendez vous moto mensuel",
+    "departement": "67",
+    "ville": "Sélestat",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-04-26",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-05-31",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-06-28",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-07-26",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-08-30",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-09-27",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-10-25",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-11-29",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-12-27",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-04-26",
+    "heureDebut": "09:00",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "Motos Anciennes, véhicules des années 70 à la fin des années 90",
+    "localisation_detail": "5 Rue Jacques Taurellus 67600 Sélestat, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/selestat/5-rue-jacques-taurellus?to=place.ChIJGdU1g-1EkUcRmTyc4sV82l4",
+    "site": "",
+    "mail": "bayard67@hotmail.fr",
+    "tel": "06 01 67 63 06",
+    "organisateur": "Motos Anciennes Centre Alsace",
+    "recurrence": "Tous les Derniers Dimanche du mois, Toute l'année.",
+    "instagram": "",
+    "facebook": "https://fr-fr.facebook.com/people/Motos-Anciennes-Centre-Alsace/100064389173869/",
+    "important": "",
+    "focus": "",
+    "restauration": false,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1776202501672-flyer.jpg",
+    "photos": [
+      "assets/images/1776202501672-photos-1.jpg"
+    ],
+    "id": 1776202501672
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Team des sportives d'alsace",
+    "departement": "68",
+    "ville": "Lutterbach",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-04-26",
+        "heureDebut": "09:00",
+        "heureFin": "14:30",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": ""
+      },
+      {
+        "date": "2026-05-31",
+        "heureDebut": "09:00",
+        "heureFin": "14:30",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": ""
+      },
+      {
+        "date": "2026-06-28",
+        "heureDebut": "09:00",
+        "heureFin": "14:30",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": ""
+      },
+      {
+        "date": "2026-07-26",
+        "heureDebut": "09:00",
+        "heureFin": "14:30",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": ""
+      },
+      {
+        "date": "2026-08-23",
+        "heureDebut": "09:00",
+        "heureFin": "14:30",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": ""
+      },
+      {
+        "date": "2026-09-27",
+        "heureDebut": "09:00",
+        "heureFin": "14:30",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": ""
+      },
+      {
+        "date": "2026-10-25",
+        "heureDebut": "09:00",
+        "heureFin": "14:30",
+        "dateFin": "",
+        "theme": "ANNULE",
+        "theme_photo": "assets/images/1776202929090-dates20261025-theme_photo.jpg"
+      }
+    ],
+    "date": "2026-04-26",
+    "heureDebut": "09:00",
+    "heureFin": "14:30",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "Exposition de voitures/motos sportives ",
+    "localisation_detail": "Cité de l'Habitat 68460 Lutterbach, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/lutterbach/cite-de-lhabitat?to=place.EixDaXTDqSBkZSBsJ0hhYml0YXQsIDY4NDYwIEx1dHRlcmJhY2gsIEZyYW5jZSIuKiwKFAoSCZElnXSahJFHEcp9eVC0mX5OEhQKEgnRW-s9l4SRRxEgNTmauV8KBA",
+    "site": "",
+    "mail": "",
+    "tel": "",
+    "organisateur": "Team des sportives d'alsace",
+    "recurrence": "Les Derniers Dimanche du mois, d'Avril à Octobre",
+    "instagram": "https://www.instagram.com/p/DWhiEA2DTtt/",
+    "facebook": "https://www.facebook.com/groups/392772617817187",
+    "important": "⚠️ ANNULATION DU CAR MEETING DU 25 OCTOBRE 2026 ⚠️  C’est avec regret que nous vous annonçons l’annulation de notre Car Meeting prévu ce dimanche 25 octobre à la Cité de l’Habitat de Lutterbach.  🌧️ La météo annoncée ne nous permet malheureusement pas de maintenir l’événement dans de bonnes conditions. Les fortes pluies et les risques d’intempéries pourraient rendre le terrain difficile d’accès et de circulation, notamment pour les véhicules exposés, mais aussi pour les visiteurs, les exposants et les membres de notre équipe.  Notre priorité reste la sécurité de chacun. Nous préférons donc prendre cette décision, même si elle est difficile, plutôt que de prendre des risques inutiles ou de vous accueillir dans des conditions qui ne seraient pas à la hauteur de ce que nous souhaitons vous proposer.  🎃 Nous savons que beaucoup d’entre vous attendaient cette édition spéciale Halloween, notamment le concours de voitures décorées, et nous sommes sincèrement désolés pour cette déception. Nous avions hâte de partager ce moment avec vous et de clôturer la saison ensemble dans une ambiance conviviale.  ❤️ Un immense merci pour votre compréhension, votre soutien et votre fidélité tout au long de la saison. C’est grâce à vous que nos événements continuent de vivre et de rassembler autant de passionnés.  Nous vous rappelons également l’importance de respecter les lieux et de circuler calmement lors de nos rassemblements : l’avenir de nos événements en dépend.  Ce n’est que partie remise ! Nous espérons vous retrouver très bientôt pour de nouvelles aventures automobiles avec le Team des Sportives d’Alsace.  Prenez soin de vous et de vos belles mécaniques. 🏁  TEAM DES SPORTIVES D’ALSACE Passion • Respect • Partage 🏴‍☠️",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "",
+    "show": true,
+    "show_detail": "Baptêmes gratuit",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1776202929090-flyer.jpg",
+    "photos": [
+      "assets/images/1776202929090-photos-1.jpg",
+      "assets/images/1776202929090-photos-2.jpg"
+    ],
+    "id": 1776202929090
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rassemblement Mensuel de Voiture Anciennes",
+    "departement": "90",
+    "ville": "Belfort",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-04-26",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-05-31",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-06-28",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-07-26",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-08-30",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-09-27",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-10-25",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-11-29",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-04-26",
+    "heureDebut": "10:00",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "",
+    "localisation_detail": "Faubourg de France 90000 Belfort, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/bourgogne-franche-comte/belfort/faubourg-de-france?to=place.EiRGYmcgZGUgRnJhbmNlLCA5MDAwMCBCZWxmb3J0LCBGcmFuY2UiLiosChQKEgl1WRBbnjySRxEFBxIFPgnPrRIUChIJ4UhO_Hg7kkcR0FANszTOCQQ",
+    "site": "",
+    "mail": "secretariatbelfortautoretro@yahoo.com",
+    "tel": "06 95 11 74 97",
+    "organisateur": "Belfort Auto Retro",
+    "recurrence": "Les derniers dimanche du mois de Mars à Novembre",
+    "instagram": "",
+    "facebook": "https://www.facebook.com/pg/BelfortAutoRetro",
+    "important": "",
+    "focus": "",
+    "restauration": false,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1776367990314-flyer.jpg",
+    "photos": [
+      "assets/images/1776367990314-photos-1.jpg"
+    ],
+    "id": 1776367990314
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Ballade Exposition Véhicules Anciens",
+    "departement": "68",
+    "ville": "Réguisheim",
+    "tarif": "mixte",
+    "dates": [
+      {
+        "date": "2026-04-26",
+        "heureDebut": "08:00",
+        "heureFin": "18:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-04-26",
+    "heureDebut": "08:00",
+    "heureFin": "18:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "Balade motorisée manifestation ouverte à toutes les  voitures et motos de collection",
+    "localisation_detail": "10 Rue de la Forêt 68890 Réguisheim, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/reguisheim/10-rue-de-la-foret?to=place.ChIJdwuPk3F3kUcRiwAjL9KgRls",
+    "site": "",
+    "mail": "lesvieillesgloires68@gmail.com",
+    "tel": "07 85 53 17 87",
+    "organisateur": "Heitz",
+    "recurrence": "",
+    "instagram": "",
+    "facebook": "",
+    "important": "",
+    "focus": "repas 20€ balade + collation 5€ par personne",
+    "restauration": true,
+    "restauration_detail": "repas sur réservation et petite restauration",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": true,
+    "balade_detail": "Inscription pour balade de 8h à 9h",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1776368333258-flyer.jpg",
+    "photos": [],
+    "id": 1776368333258
+  },
+  {
+    "type": "rassemblement",
+    "titre": "HOPLA FESCHT, FRIEJOHR’S FESCHT",
+    "departement": "67",
+    "ville": "Tieffenbach",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-04-26",
+        "heureDebut": "10:00",
+        "heureFin": "19:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-04-26",
+    "heureDebut": "10:00",
+    "heureFin": "19:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "Exposition de voitures anciennes, de prestige, youngtimer, tracteurs toutes générations agricoles ou poids lourds, motos et mobylettes et tous engins roulants insolites",
+    "localisation_detail": "Tieffenbach - Struth 67290 Tieffenbach, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/tieffenbach/tieffenbach-struth?to=place.ChIJxd2Pg2QklEcRM5_UXpPTs_o",
+    "site": "https://kahleburjerlewe.fr",
+    "mail": "kahleburjer.lewe@gmail.com",
+    "tel": "06 16 80 13 67",
+    "organisateur": "Kahleburjer Lewe et la société DFCS",
+    "recurrence": "",
+    "instagram": "",
+    "facebook": "https://kahleburjerlewe.fr",
+    "important": "",
+    "focus": "Tartes flambées pizzas à partir de 13 heures.\nPetite restauration toute la journée !\nentrée libre pour l'expo et les animations !",
+    "restauration": true,
+    "restauration_detail": "Restauration: Repas de midi sur réservation (choucroute bien garnie + dessert à 20 €) Réservation : D.Osswald 06 36 15 78 78 ou D.Fritschmann 06 15 20 02 04",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1776368852925-flyer.jpg",
+    "photos": [],
+    "id": 1776368852925
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rencontres mensuelles de véhicules de collection",
+    "departement": "67",
+    "ville": "Bernolsheim",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-04-26",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-05-31",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-06-28",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-07-26",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-08-30",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-09-27",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-10-25",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-04-26",
+    "heureDebut": "10:00",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "Rencontres mensuelles de véhicules de collection : voitures, yougtimers, deux-roues, tracteurs, camions, autocars...",
+    "localisation_detail": "Super U 20 Rte de Brumath BP 20, 67170 Bernolsheim, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/bernolsheim/super-u?to=place.ChIJ5UACFwC_lkcRLlhR4tTEV2A",
+    "site": "https://www.europ-classic-motors.fr/",
+    "mail": "contact@europ-classic-motors.com",
+    "tel": "06.20.40.94.66.",
+    "organisateur": "Europ Classic Motors",
+    "recurrence": "Les 4èmes Dimanche du mois, de Mars à Octobre",
+    "instagram": "",
+    "facebook": "https://www.facebook.com/people/Europ-Classic-Motors/100089664198149/",
+    "important": "",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "Buvette",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "",
+    "photos": [],
+    "id": 1776369198754
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Youngtimers Club, Rassemblement de Voitures Pas Si Anciennes !",
+    "departement": "67",
+    "ville": "Geispolsheim",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-05-02",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-06-06",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-07-04",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-08-01",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-09-05",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-10-03",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-11-07",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-12-05",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-05-02",
+    "heureDebut": "09:30",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "Le rendez-vous mensuel des amoureux des véhicules des années 70 à la fin des années 90, le Youngtimers Club : Alsace se tient chez Tacot au 13, rue du Pont du Péage à Geispolsheim, tous les premiers samedi du mois. Café offert sur place, visite du showroom et de la galerie, remplis de miniatures",
+    "localisation_detail": "13 Rue du Pont-du-Péage 67118 Geispolsheim, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/geispolsheim/13-rue-du-pont-du-peage?to=place.ChIJocWsCXPKlkcR_R54SMC3lkU",
+    "site": "",
+    "mail": "contact.tacot@gmail.com",
+    "tel": "03 90 40 70 00",
+    "organisateur": "Tacot et le magazine Youngtimers",
+    "recurrence": "Rendez-vous tous les premiers samedi du mois de mars à décembre",
+    "instagram": "",
+    "facebook": "https://www.facebook.com/YoungtimersAlsace/",
+    "important": "",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": " Café et boissons ",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1776369523330-flyer.jpg",
+    "photos": [
+      "assets/images/1776369523330-photos-1.jpg"
+    ],
+    "id": 1776369523330
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Retrorencard Alsace",
+    "departement": "67",
+    "ville": "Dorlisheim",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-05-03",
+        "heureDebut": "09:30",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-06-07",
+        "heureDebut": "09:30",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-07-05",
+        "heureDebut": "09:30",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-08-02",
+        "heureDebut": "09:30",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-09-06",
+        "heureDebut": "09:30",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-10-04",
+        "heureDebut": "09:30",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-11-01",
+        "heureDebut": "09:30",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-12-06",
+        "heureDebut": "09:30",
+        "heureFin": "12:30",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-05-03",
+    "heureDebut": "09:30",
+    "heureFin": "12:30",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "réservé aux véhicules tout types de + de 30 ans",
+    "localisation_detail": "Cinéma Cinéville Le Trèfle Zone de loisir Le Trèfle 1 place de l'Éléphant, 67120 Dorlisheim, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/dorlisheim/cinema-cineville-le-trefle?to=place.ChIJR0XM_XiylkcRN7d0VsCCTpk",
+    "site": "http://www.retrorencard-alsace.org",
+    "mail": "fabrice.reithofer@laposte.net",
+    "tel": "06 86 55 00 56",
+    "organisateur": "Retrorencard Alsace",
+    "recurrence": "Tous les 1ers Dimanche du mois, Toute l'année.",
+    "instagram": "https://www.instagram.com/retrorencard/",
+    "facebook": "https://www.facebook.com/retrorencardstrasbourgofficiel",
+    "important": "",
+    "focus": "",
+    "restauration": false,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1776369933265-flyer.jpg",
+    "photos": [],
+    "id": 1776369933265
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rassemblement Let' s Go en Auto",
+    "departement": "68",
+    "ville": "Altkirch",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-05-03",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-05-31",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-07-05",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-08-02",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-09-06",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-10-04",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-11-01",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-12-06",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-05-03",
+    "heureDebut": "09:00",
+    "heureFin": "13:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "rassemblement tous types de véhicules( anciens, yougtimers, sportives, américaines...)",
+    "localisation_detail": "E.Leclerc ALTKIRCH Rte de Mulhouse, 68130 Altkirch, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/altkirch/e.leclerc-altkirch?to=place.ChIJ6Xjo8B6OkUcRI7sNb475aSE",
+    "site": "",
+    "mail": "",
+    "tel": "",
+    "organisateur": "Romain Bissel",
+    "recurrence": "Les 1ers Dimanche du mois, de Mars à Décembre",
+    "instagram": "https://www.instagram.com/lets.goauto/",
+    "facebook": "https://www.facebook.com/people/lets-go-en-auto/100095429740606/?utm_source=ig&utm_medium=social&utm_content=link_in_bio",
+    "important": "",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "café, boissons et sandwich sur place",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": true,
+    "flyer": "assets/images/1776370229845-flyer.jpg",
+    "photos": [
+      "assets/images/1776370229845-photos-1.jpg"
+    ],
+    "id": 1776370229845
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rassemblement mensuel du Colmar Auto Rétro",
+    "departement": "68",
+    "ville": "Colmar",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-05-03",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-06-07",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-07-05",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-08-02",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-09-06",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-10-04",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-11-01",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-12-06",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-05-03",
+    "heureDebut": "09:00",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "30 ans ou prestiges",
+    "localisation_detail": "E.Leclerc COLMAR 111 Rte de Neuf-Brisach, 68000 Colmar, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/colmar/e.leclerc-colmar?to=place.ChIJHbyGEFVvkUcRwD2ht-Bs4y8",
+    "site": "https://colmar-auto-retro.org/",
+    "mail": "",
+    "tel": "",
+    "organisateur": "Colmar Auto Rétro",
+    "recurrence": "Tous les 1ers Dimanche du mois, Toute l'année",
+    "instagram": "",
+    "facebook": "https://www.facebook.com/ColmarAutoRetro/",
+    "important": "",
+    "focus": "",
+    "restauration": false,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1776370812981-flyer.jpg",
+    "photos": [
+      "assets/images/1776370812981-photos-1.jpg"
+    ],
+    "id": 1776370812981
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rendez Vous Mensuel de Voitures Anciennes",
+    "departement": "67",
+    "ville": "Soultz-sous-Forêts",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-05-10",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-06-14",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-07-12",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-08-09",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-09-13",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-10-11",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-05-10",
+    "heureDebut": "10:00",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "il faut être en règle avec son véhicule et respecter le code de la route",
+    "localisation_detail": "E.Leclerc Georges Chrétien Rosentritt, 2, Soultz-sous-Forêts, Bas-Rhin, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/e.leclerc-georges-chretien-rosentritt-2-soultz-sous-forets?to=place.w.5177833.51778333.23537297",
+    "site": "",
+    "mail": "pilgram.francois@orange.fr",
+    "tel": "03 88 80 63 84",
+    "organisateur": "F. Pilgram et F. Acker",
+    "recurrence": "Les 2èmes Dimanche du mois, d'Avril à Octobre",
+    "instagram": "",
+    "facebook": "",
+    "important": "",
+    "focus": "il n'y a pas de buvette et aucune vente professionnelle n'est autorisée par Leclerc",
+    "restauration": false,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "",
+    "photos": [],
+    "id": 1776371215261
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rasso Club Ravage",
+    "departement": "67",
+    "ville": "Rosheim",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-04-19",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-05-17",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-04-19",
+    "heureDebut": "09:30",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "",
+    "localisation_detail": "Auchan 33C Avenue de la Gare, Rosheim, Bas-Rhin",
+    "waze": "Utilisez Waze pour aller à Auchan, 33C Avenue de la Gare, Rosheim, Bas-Rhin : https://waze.com/ul/hu0t7fm351",
+    "site": "",
+    "mail": "contact@club-ravage.fr",
+    "tel": "0687249601",
+    "organisateur": "Club ravage",
+    "recurrence": "",
+    "instagram": "",
+    "facebook": "https://www.facebook.com/share/18jBemGFaK/?mibextid=wwXIfr",
+    "important": "",
+    "focus": "",
+    "restauration": false,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1776376836522-flyer.jpg",
+    "photos": [
+      "assets/images/1776376836522-photos-1.jpg",
+      "assets/images/1776376836522-photos-2.jpg"
+    ],
+    "id": 1776376836522
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Night Ride Crew",
+    "departement": "68",
+    "ville": "Issenheim",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-04-24",
+        "heureDebut": "18:00",
+        "heureFin": "23:00",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": ""
+      },
+      {
+        "date": "2026-05-15",
+        "heureDebut": "19:00",
+        "heureFin": "01:00",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": ""
+      },
+      {
+        "date": "2026-06-19",
+        "heureDebut": "19:00",
+        "heureFin": "01:00",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": ""
+      },
+      {
+        "date": "2026-07-17",
+        "heureDebut": "19:00",
+        "heureFin": "01:00",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": ""
+      },
+      {
+        "date": "2026-08-21",
+        "heureDebut": "19:00",
+        "heureFin": "01:00",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": ""
+      },
+      {
+        "date": "2026-09-25",
+        "heureDebut": "19:00",
+        "heureFin": "01:00",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": ""
+      },
+      {
+        "date": "2026-10-31",
+        "heureDebut": "19:00",
+        "heureFin": "01:00",
+        "dateFin": "",
+        "theme": "Halloween",
+        "theme_photo": "assets/images/1776461426908-dates20261031-theme_photo.jpg"
+      }
+    ],
+    "date": "2026-04-24",
+    "heureDebut": "18:00",
+    "heureFin": "23:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "",
+    "localisation_detail": "American x Design 34 Rue de l'Industrie, 68500 Issenheim, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/issenheim/american-x-design?navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location&to=place.ChIJ2QIWUgB5kUcR8A2A65vcgoI",
+    "site": "",
+    "mail": "",
+    "tel": "",
+    "organisateur": "night.ride.crew",
+    "recurrence": "",
+    "instagram": "https://www.instagram.com/night.ride.crew/",
+    "facebook": "https://www.facebook.com/people/Night-Ride-Crew/61575720693841/?utm_source=ig&utm_medium=social&utm_content=link_in_bio",
+    "instagram_label": "Instagram - NightRideCrew",
+    "facebook_label": "Facebook - NightRideCrew",
+    "important": "",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": true,
+    "flyer": "assets/images/1776461426908-flyer.jpg",
+    "photos": [
+      "assets/images/1776461426908-photos-1.jpg"
+    ],
+    "id": 1776461426908
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rencontre Mensuelle véhicules de collection",
+    "departement": "67",
+    "ville": "Brumath",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-04-26",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-05-24",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-06-28",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-07-26",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-08-23",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-09-27",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-10-25",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-04-26",
+    "heureDebut": "10:00",
+    "heureFin": "12:30",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "",
+    "localisation_detail": "20 Rte de Brumath 67170 Bernolsheim, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/bernolsheim/20-rte-de-brumath?to=place.ChIJdTX5N1m-lkcR4Ph5CwPLfGM",
+    "site": "https://www.europ-classic-motors.fr/",
+    "mail": "",
+    "tel": "",
+    "organisateur": "Association Europ Classic Motors",
+    "recurrence": "Tous les 4eme dimanche du mois de mars à octobre",
+    "instagram": "",
+    "facebook": "",
+    "important": "",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "Food Truck",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1776717969604-flyer.jpg",
+    "photos": [
+      "assets/images/1776717969604-photos-1.jpg"
+    ],
+    "id": 1776717969604
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rencontre Mensuelle Autocars Anciens de France",
+    "departement": "67",
+    "ville": "Wissembourg",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-05-03",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-06-07",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-07-05",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-08-02",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-09-06",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-10-04",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-05-03",
+    "heureDebut": "10:00",
+    "heureFin": "12:30",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "",
+    "localisation_detail": "Conservatoire des Transports / Autocars Anciens de France Rue de Lauterbourg Altenstadt, 67160 Wissembourg, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/wissembourg/conservatoire-des-transports-autocars-anciens-de-france?navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location&to=place.ChIJ37O9tCb3lkcRwfmW3u0MP-M",
+    "site": "https://autocarsanciensdefrance.fr/",
+    "mail": "aaf67160@gmx.fr",
+    "tel": "",
+    "organisateur": "Autocars Anciens de France",
+    "recurrence": "Tous les 1er dimanche du mois de mars à novembre",
+    "instagram": "",
+    "facebook": "",
+    "important": "Le conservatoire des transports est ouvert à la visite les dimanches et jours férié",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "Buvette : café, jus de fruits, softs, bière…",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1776718443819-flyer.jpg",
+    "photos": [],
+    "id": 1776718443819
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rencontres mensuelles du Sport Auto Passion de l’outre forêt",
+    "departement": "67",
+    "ville": "Betschdorf",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-05-24",
+        "heureDebut": "09:45",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-06-28",
+        "heureDebut": "09:45",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-07-26",
+        "heureDebut": "09:45",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-08-23",
+        "heureDebut": "09:45",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-09-27",
+        "heureDebut": "09:45",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-10-25",
+        "heureDebut": "09:45",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-05-24",
+    "heureDebut": "09:45",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "",
+    "localisation_detail": "12 Rue du Bannholz 67660 Betschdorf, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/betschdorf/12-rue-du-bannholz?to=place.ChIJ9cOv4WPulkcRHASsTdoaUdM",
+    "site": "",
+    "mail": "",
+    "tel": "06 80 32 84 18",
+    "organisateur": "Sport Auto Passion de l'Outre Foret",
+    "recurrence": "Tous les 4eme dimanches du mois d'avril à octobre",
+    "instagram": "",
+    "facebook": "https://www.facebook.com/p/Sport-Auto-Passion-de-lOutre-Foret-100057634141478/",
+    "facebook_label": "Sport Auto Passion de l'Outre Foret",
+    "important": "",
+    "focus": "Pour cette 1èred ‘avril nous aurons l’honneur d’accueillir le club « Triumph Alsace » ainsi que le section alsacienne du « MG Club de France ». Donc une spéciale Anglaises…\nPuis en mai, nous accueillerons à nouveau la section Alsacienne du club BMW Série Z ainsi que tous les cabriolets de la marque Munichoise….\nPuis Spéciale Alpine en juillet et Porsche en septembre. ",
+    "restauration": true,
+    "restauration_detail": "Café offert au exposant",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1776718972387-flyer.jpg",
+    "photos": [],
+    "id": 1776718972387
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rendez vous mensuel de Haguenau",
+    "departement": "67",
+    "ville": "Haguenau",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-04-19",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-05-17",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-06-21",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-07-19",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-08-16",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-09-20",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2026-10-18",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-04-19",
+    "heureDebut": "09:30",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "",
+    "localisation_detail": "Parking Vieille-Île Rue de la Vieille Île, 67500 Haguenau, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/haguenau/parking-vieille-ile?navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location&to=place.ChIJ3fPAz9nqlkcR4fGXRBlRjpg",
+    "site": "",
+    "mail": "",
+    "tel": "",
+    "organisateur": "Alsace Nord Passion Automobile ",
+    "recurrence": "Tous les 3eme dimanche du mois d'avril à octobre",
+    "instagram": "https://www.instagram.com/anpa_67500",
+    "facebook": "https://www.facebook.com/ANPA67500/",
+    "instagram_label": "Alsace Nord Passion Automobile ",
+    "facebook_label": "Alsace Nord Passion Automobile ",
+    "important": "Nous vous remercions de bien vouloir respecter le règlement ainsi que les décisions des organisateurs. Tout manquement aux règles entraînera l'exclusion de l'événement",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "Buvette sur place",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1776719461163-flyer.jpg",
+    "photos": [
+      "assets/images/1776719461163-photos-1.jpg"
+    ],
+    "id": 1776719461163
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Car Night VW",
+    "departement": "68",
+    "ville": "Issenheim",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-04-25",
+        "heureDebut": "18:00",
+        "heureFin": "01:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-04-25",
+    "heureDebut": "18:00",
+    "heureFin": "01:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "Parking vehicule VW mais aussi parking Multimarque",
+    "localisation_detail": "American x Design 34 Rue de l'Industrie, 68500 Issenheim, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/issenheim/american-x-design?navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location&to=place.ChIJ2QIWUgB5kUcR8A2A65vcgoI",
+    "site": "https://docs.google.com/forms/d/e/1FAIpQLSeS7dhuYtsj3Sfpc3MdFwZkK2h0GRhCti5cggm22_FzciqZ5w/viewform",
+    "mail": "",
+    "tel": "",
+    "organisateur": "R2LT",
+    "recurrence": "",
+    "instagram": "https://www.instagram.com/quentin.r2lt/",
+    "facebook": "https://www.instagram.com/americanxdesign/?locale=fr_FR",
+    "instagram_label": "R2LT",
+    "facebook_label": "American X Design",
+    "important": "",
+    "focus": "Inscription possible via google forms",
+    "restauration": true,
+    "restauration_detail": "",
+    "show": true,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": true,
+    "flyer": "assets/images/1776855113351-flyer.jpg",
+    "photos": [
+      "assets/images/1776855113351-photos-1.jpg",
+      "assets/images/1776855113351-photos-2.jpg"
+    ],
+    "id": 1776855113351
+  },
+  {
+    "type": "rassemblement",
+    "titre": "R2LT Car Night",
+    "departement": "68",
+    "ville": "Issenheim",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-05-09",
+        "heureDebut": "18:00",
+        "heureFin": "01:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-05-09",
+    "heureDebut": "18:00",
+    "heureFin": "01:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "Sélection à l'entrée",
+    "localisation_detail": "American x Design 34 Rue de l'Industrie, 68500 Issenheim, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/issenheim/american-x-design?navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location&to=place.ChIJ2QIWUgB5kUcR8A2A65vcgoI",
+    "site": "",
+    "mail": "AXDBAR@OUTLOOK.FR",
+    "tel": "",
+    "organisateur": "https://www.instagram.com/quentin.r2lt/",
+    "recurrence": "",
+    "instagram": [
+      "https://www.instagram.com/americanxdesign/?locale=fr_FR",
+      "https://www.instagram.com/quentin.r2lt/?locale=fr_FR"
+    ],
+    "facebook": "",
+    "important": "",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": true,
+    "flyer": "assets/images/1778087608023-flyer.jpg",
+    "photos": [],
+    "id": 1778087608023
+  },
+  {
+    "type": "rassemblement",
+    "titre": "R2LT Stance Night",
+    "departement": "68",
+    "ville": "Issenheim",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-05-16",
+        "heureDebut": "18:00",
+        "heureFin": "01:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-05-16",
+    "heureDebut": "18:00",
+    "heureFin": "01:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "édition Stance",
+    "localisation_detail": "American x Design 34 Rue de l'Industrie, 68500 Issenheim, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/issenheim/american-x-design?navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location&to=place.ChIJ2QIWUgB5kUcR8A2A65vcgoI",
+    "site": "",
+    "mail": "",
+    "tel": "",
+    "organisateur": "Quentin.r2lt",
+    "recurrence": "",
+    "instagram": "https://www.instagram.com/americanxdesign/?locale=fr_FR",
+    "facebook": "https://www.instagram.com/quentin.r2lt/?locale=fr_FR",
+    "important": "",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "Buvette sur place (restauration possible en fonction de l’organisation)",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": true,
+    "flyer": "assets/images/1778690212032-flyer.jpg",
+    "photos": [
+      "assets/images/1778690212032-photos-1.jpg"
+    ],
+    "id": 1778690212032
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Fans des véhicules anciens - Chénard & Walker",
+    "departement": "68",
+    "ville": "Mulhouse",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-05-14",
+        "heureDebut": "09:00",
+        "heureFin": "09:30",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-05-14",
+    "heureDebut": "09:00",
+    "heureFin": "09:30",
+    "vehicules": [],
+    "vehicules_anciens": false,
+    "vehicules_modernes": false,
+    "vehicules_detail": "Chénard & Walker",
+    "localisation_detail": "Cité du Train - Patrimoine SNCF 2 Rue Alfred de Glehn, 68200 Mulhouse, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/mulhouse/cite-du-train-patrimoine-sncf?to=place.ChIJi3WiUDWbkUcRTgdvG2OBShg",
+    "site": "",
+    "mail": "",
+    "tel": "",
+    "organisateur": "Fans des véhicules anciens",
+    "recurrence": "",
+    "instagram": "https://www.instagram.com/fans_des_vehicules_anciens/",
+    "facebook": "https://www.instagram.com/rdv_mensuel_du_trident/",
+    "important": "Le club est en sortie annuelle en Alsace et fera étape à la Cité du Train pour une visite exceptionnelle. Une belle occasion de voir ces autos peu communes réunies dans un cadre unique !",
+    "focus": "",
+    "restauration": false,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1778693180736-flyer.jpg",
+    "photos": [],
+    "id": 1778693180736
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Molsheim Cox Show",
+    "departement": "67",
+    "ville": "Molsheim",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-05-15",
+        "heureDebut": "10:00",
+        "heureFin": "18:00",
+        "dateFin": "2026-05-17"
+      }
+    ],
+    "date": "2026-05-15",
+    "heureDebut": "10:00",
+    "heureFin": "18:00",
+    "vehicules": [],
+    "vehicules_anciens": false,
+    "vehicules_modernes": false,
+    "vehicules_detail": "",
+    "localisation_detail": "Molsheim France",
+    "waze": "https://www.waze.com/fr/live-map/directions/molsheim-grand-est-fr?to=place.ChIJuSxm1fatlkcRORnTIzKbgbY",
+    "site": "https://www.coxshow.fr/index_m.html",
+    "mail": "",
+    "tel": "",
+    "organisateur": "Indépendance Cox Club de Strasbourg ",
+    "recurrence": "Annuel",
+    "instagram": "https://www.instagram.com/molsheim_coxshow",
+    "facebook": "https://www.facebook.com/CoxShow/?locale=fr_FR",
+    "important": "",
+    "focus": "Organisé par l'Indépendance Cox Club de Strasbourg et le comité des fêtes de Molsheim, ce meeting est incontournable dans l'est de la France, avec plus de 900 véhicules en 2025 ce rassemblement sort du lot de par son cadre somptueux, son ambiance et ses animations, le tout sous un soleil magnifique.",
+    "restauration": true,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": true,
+    "afterwork_dj_detail": "",
+    "animations": true,
+    "animations_detail": "",
+    "balade": true,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1778834821751-flyer.jpg",
+    "photos": [
+      "assets/images/1778834821751-photos-1.jpg",
+      "assets/images/1778834821751-photos-2.jpg",
+      "assets/images/1778834821751-photos-3.jpg"
+    ],
+    "id": 1778834821751
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Exposition AutoMülh x Cité du train",
+    "departement": "68",
+    "ville": "Mulhouse",
+    "tarif": "payant",
+    "dates": [
+      {
+        "date": "2026-05-30",
+        "heureDebut": "10:00",
+        "heureFin": "18:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-05-30",
+    "heureDebut": "10:00",
+    "heureFin": "18:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "Sportives, anciennes, prestige, rallye, supercars  etc.",
+    "localisation_detail": "Cité du Train - Patrimoine SNCF 2 Rue Alfred de Glehn, 68200 Mulhouse, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/mulhouse/cite-du-train-patrimoine-sncf?to=place.ChIJi3WiUDWbkUcRTgdvG2OBShg",
+    "site": "https://reservation.citedutrain.com/event/exposition-automulh-36/register?utm_source=ig&utm_medium=social&utm_content=link_in_bio",
+    "mail": "",
+    "tel": "",
+    "organisateur": "https://www.instagram.com/automulh/",
+    "recurrence": "",
+    "instagram": [
+      "https://www.instagram.com/automulh/",
+      "https://www.instagram.com/citedutrain/"
+    ],
+    "facebook": "",
+    "important": "Tarif Special de 13 euros pour la journée",
+    "focus": "Pas d'animaux",
+    "restauration": true,
+    "restauration_detail": "Restaurant du musée \" le Mistral\"  - Pique nique possible",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": true,
+    "animations_detail": "Livret jeux remis sur demande a l'accueil",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1780074760377-flyer.jpg",
+    "photos": [
+      "assets/images/1780074760377-photos-1.jpg"
+    ],
+    "id": 1780074760377
+  },
+  {
+    "type": "rassemblement",
+    "titre": "7e Fête de la bielle",
+    "departement": "68",
+    "ville": "Petit-Landau",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2026-06-21",
+        "heureDebut": "10:00",
+        "heureFin": "17:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-06-21",
+    "heureDebut": "10:00",
+    "heureFin": "17:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "Attention: Seul les véhicules anciens de plus de trente ans seront acceptés sur le lieu de l'exposition!",
+    "localisation_detail": "Salle polyvalente - Petit-Landau 68490",
+    "waze": "",
+    "site": "https://www.jds.fr/saint-louis/manifestations/fetes/7e-fete-de-la-bielle-1486164_A",
+    "mail": "mailto:lesfousdespistons@gmail.com",
+    "tel": "",
+    "organisateur": "les fous des pistons",
+    "recurrence": "",
+    "instagram": "",
+    "facebook": "https://www.facebook.com/share/1JMnmBAqcS/?mibextid=wwXIfr",
+    "important": "",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": true,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1781802517122-flyer.jpg",
+    "photos": [],
+    "id": 1781802517122
+  },
+  {
+    "type": "rassemblement",
+    "titre": "American X Design - Asgard",
+    "departement": "68",
+    "ville": "Issenheim",
+    "tarif": "mixte",
+    "dates": [
+      {
+        "date": "2026-06-20",
+        "heureDebut": "16:00",
+        "heureFin": "01:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2026-06-20",
+    "heureDebut": "16:00",
+    "heureFin": "01:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "",
+    "localisation_detail": "American x Design 34 Rue de l'Industrie, 68500 Issenheim, France",
+    "waze": "",
+    "site": "",
+    "mail": "",
+    "tel": "",
+    "organisateur": "American X Design & Asgard",
+    "recurrence": "",
+    "instagram": "",
+    "facebook": "",
+    "important": "",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": true,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": true,
+    "flyer": "assets/images/1781803127665-flyer.jpg",
+    "photos": [
+      "assets/images/1781803127665-photos-1.jpg",
+      "assets/images/1781803127665-photos-2.jpg",
+      "assets/images/1781803127665-photos-3.jpg"
+    ],
+    "id": 1781803127665
+  },
+  {
+    "id": 1798713524725,
+    "type": "loisir",
+    "titre": "American X Design",
+    "departement": "68",
+    "ville": "Issenheim",
+    "adresse": "34 rue de l'Industrie, 68500 Issenheim",
+    "accroche": "Un lieu où la passion automobile se vit",
+    "description": "American X Design est un véritable écrin pour partager sa passion de l'automobile. Des événements réguliers : rencontres, rassemblements, soirées à thème… il y en aura pour tous les goûts et toutes les marques. Un espace dédié à l'automobile pour discuter, échanger et partager sa passion avec d'autres amateurs. Des balades organisées pour partir à la découverte de la région en convoi. Un café pour se détendre et une terrasse pour profiter du beau temps tout en admirant les belles voitures. American X Design, c'est avant tout une histoire d'amitié et de partage, portée par trois valeurs essentielles : la passion, la convivialité et la simplicité.",
+    "type_loisir": "Bar",
+    "tarifs": [],
+    "horaires": [
+      {
+        "jour": "Lundi",
+        "ferme": true
+      },
+      {
+        "jour": "Mardi",
+        "ferme": true
+      },
+      {
+        "jour": "Mercredi",
+        "ferme": true
+      },
+      {
+        "jour": "Jeudi",
+        "ouverture": "17:00",
+        "fermeture": "01:00"
+      },
+      {
+        "jour": "Vendredi",
+        "ouverture": "17:00",
+        "fermeture": "01:00"
+      },
+      {
+        "jour": "Samedi",
+        "ouverture": "17:00",
+        "fermeture": "01:00"
+      },
+      {
+        "jour": "Dimanche",
+        "ouverture": "10:00",
+        "fermeture": "21:00"
+      }
+    ],
+    "tel": "03 56 98 00 60",
+    "mail": "AXDBAR@OUTLOOK.FR",
+    "site": "",
+    "instagram": "https://www.instagram.com/explore/locations/103689626152500/american-x-design/",
+    "facebook": "https://www.facebook.com/p/American-X-Design-100095470800598/",
+    "waze": "https://ul.waze.com/ul?place=ChIJ2QIWUgB5kUcR8A2A65vcgoI&ll=47.89159250%2C7.24590820",
+    "publie": true,
+    "flyer": "assets/images/1798713524725-flyer.jpg",
+    "photos": [
+      "assets/images/1798713524725-photo-1.jpg",
+      "assets/images/1798713524725-photo-2.jpg",
+      "assets/images/1798713524725-photo-3.jpg"
+    ]
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rassemblement Mensuel du Centre Alsace",
+    "departement": "67",
+    "ville": "Sélestat",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2027-04-11",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2027-04-11",
+    "heureDebut": "10:00",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "",
+    "localisation_detail": "Châtenois France",
+    "waze": "https://www.waze.com/fr/live-map/directions/chatenois-grand-est-fr?to=place.ChIJ02Ldkv9akUcRwF05mrlfCgQ",
+    "site": "",
+    "mail": "aveca.alsace@gmail.com",
+    "tel": "",
+    "organisateur": "Amicale des véhicules d'Epoque du Centre Alsace",
+    "recurrence": "chaque 2e dimanche du mois",
+    "instagram": "",
+    "facebook": "https://www.facebook.com/AutoRetroOhnenheim/?locale=fr_FR",
+    "important": "",
+    "focus": "",
+    "restauration": false,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1798725439441-flyer.jpg",
+    "photos": [
+      "assets/images/1798725439441-photos-1.jpg"
+    ],
+    "id": 1798725439441
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Le Trident",
+    "departement": "68",
+    "ville": "Mulhouse",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2027-04-11",
+        "heureDebut": "10:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-05-09",
+        "heureDebut": "10:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-06-13",
+        "heureDebut": "10:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-07-11",
+        "heureDebut": "10:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-08",
+        "heureDebut": "10:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-09-12",
+        "heureDebut": "10:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-10",
+        "heureDebut": "10:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-11-14",
+        "heureDebut": "10:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2027-04-11",
+    "heureDebut": "10:00",
+    "heureFin": "13:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "",
+    "localisation_detail": "Le Trident Rue Paul Cézanne, 32, Mulhouse, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/le-trident-rue-paul-cezanne-32-mulhouse?navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location&to=place.w.4784605.47780518.17626664",
+    "site": "",
+    "mail": "didier@escal.fr",
+    "tel": "0608914761",
+    "organisateur": "FVA Mulhouse",
+    "recurrence": "tous les 2e dimanche de chaque mois de Mars à Novembre inclus",
+    "instagram": "https://www.instagram.com/fans_des_vehicules_anciens/",
+    "facebook": "https://www.facebook.com/RDVmensuelDeMulhouseAuTrident/?locale=fr_FR",
+    "important": "",
+    "focus": "",
+    "restauration": false,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": true,
+    "flyer": "assets/images/1798725440441-flyer.jpg",
+    "photos": [
+      "assets/images/1798725440441-photos-1.jpg"
+    ],
+    "id": 1798725440441
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rendez Vous Mensuel de Voitures Anciennes",
+    "departement": "67",
+    "ville": "Soultz-sous-Forêts",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2027-04-11",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-05-09",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-06-13",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-07-11",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-08",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-09-12",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-10",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2027-04-11",
+    "heureDebut": "10:00",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "il faut être en règle avec son véhicule et respecter le code de la route",
+    "localisation_detail": "E.Leclerc Georges Chrétien Rosentritt, 2, Soultz-sous-Forêts, Bas-Rhin, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/e.leclerc-georges-chretien-rosentritt-2-soultz-sous-forets?to=place.w.5177833.51778333.23537297",
+    "site": "",
+    "mail": "pilgram.francois@orange.fr",
+    "tel": "03 88 80 63 84",
+    "organisateur": "F. Pilgram et F. Acker",
+    "recurrence": "Les 2èmes Dimanche du mois, d'Avril à Octobre",
+    "instagram": "",
+    "facebook": "",
+    "important": "",
+    "focus": "il n'y a pas de buvette et aucune vente professionnelle n'est autorisée par Leclerc",
+    "restauration": false,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "",
+    "photos": [],
+    "id": 1798725441441
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rendez-vous Mensuel Tako 68",
+    "departement": "68",
+    "ville": "Cernay",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2027-04-18",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-05-16",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-06-20",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-07-18",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-15",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-09-19",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-17",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2027-04-18",
+    "heureDebut": "09:30",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "",
+    "localisation_detail": "Garage Courtois 18 Fbg de Belfort, 68700 Cernay, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/cernay/garage-courtois?to=place.ChIJZyiyICOBkUcRShj_OySERLE",
+    "site": "https://club-tako-68.e-monsite.com/",
+    "mail": "tako.68@orange.fr",
+    "tel": "06 16 96 48 44 ",
+    "organisateur": "Tako 68",
+    "recurrence": "3eme dimanche du mois de Mars à Octobre",
+    "instagram": "https://www.instagram.com/tako.68",
+    "facebook": "https://www.facebook.com/tako68cernay",
+    "instagram_label": "Instagram - Tako 68",
+    "important": "",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": true,
+    "flyer": "assets/images/1798725442441-flyer.jpg",
+    "photos": [
+      "assets/images/1798725442441-photos-1.jpg"
+    ],
+    "id": 1798725442441,
+    "facebook_label": "Facebook - Tako 68"
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rencard des Amis du Musée",
+    "departement": "68",
+    "ville": "Mulhouse",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2027-03-07",
+        "heureDebut": "09:00",
+        "heureFin": "11:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-04-04",
+        "heureDebut": "09:00",
+        "heureFin": "11:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-05-02",
+        "heureDebut": "09:00",
+        "heureFin": "11:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-06-06",
+        "heureDebut": "09:00",
+        "heureFin": "11:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-07-04",
+        "heureDebut": "09:00",
+        "heureFin": "11:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-01",
+        "heureDebut": "09:00",
+        "heureFin": "11:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-09-05",
+        "heureDebut": "09:00",
+        "heureFin": "11:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-03",
+        "heureDebut": "09:00",
+        "heureFin": "11:30",
+        "dateFin": ""
+      }
+    ],
+    "date": "2027-03-07",
+    "heureDebut": "09:00",
+    "heureFin": "11:30",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "Nous souhaitons réserver ce rassemblement aux véhicules de plus de 45 ans, donc immatriculés avant le 31/12/1980.",
+    "localisation_detail": "Musée National de l'Automobile, collection Schlumpf 17 Rue de la Mertzau, 68100 Mulhouse, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/mulhouse/musee-national-de-lautomobile,-collection-schlumpf?to=place.ChIJ7RcBPWSbkUcRk8VEFPaJIZo",
+    "site": "https://www.musee-automobile.fr/les-amis-du-musee/",
+    "mail": "",
+    "tel": "+33 6 36 96 19 13",
+    "organisateur": "Les amis du musée",
+    "recurrence": "chaque premier dimanche du mois de mars à octobre",
+    "instagram": "",
+    "facebook": "",
+    "important": "",
+    "focus": "",
+    "restauration": false,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1798725443441-flyer.jpg",
+    "photos": [
+      "assets/images/1798725443441-photos-1.jpg"
+    ],
+    "id": 1798725443441
+  },
+  {
+    "type": "rassemblement",
+    "titre": "R4D",
+    "departement": "68",
+    "ville": "Guebwiller",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2027-03-28",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-04-25",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-05-23",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-06-27",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-07-25",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-22",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-09-26",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-24",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2027-03-28",
+    "heureDebut": "09:00",
+    "heureFin": "13:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "véhicules anciens, d’au moins 30 ans",
+    "localisation_detail": "Place de l'Hôtel de ville 68500 Guebwiller, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/guebwiller/place-de-lhotel-de-ville?to=place.EjJQbC4gZGUgbCdIw7R0ZWwgZGUgdmlsbGUsIDY4NTAwIEd1ZWJ3aWxsZXIsIEZyYW5jZSIuKiwKFAoSCZMBWTTqfpFHEZNrsN6FlMDmEhQKEglTYqUKw36RRxEe72JcYdOLsQ",
+    "site": "",
+    "mail": "r4dguebwiller@gmail.com",
+    "tel": "06 45 75 47 05",
+    "organisateur": " R4D - Muller François",
+    "recurrence": "chaque 4e dimanche du mois de mars à octobre",
+    "instagram": "",
+    "facebook": "https://www.facebook.com/people/Rassemblement-du-quatri%C3%A8me-dimanche/100054536826213/",
+    "important": "",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "Buvette et petite restauration sur place.",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": true,
+    "flyer": "assets/images/1798725444441-flyer.jpg",
+    "photos": [
+      "assets/images/1798725444441-photos-1.jpg",
+      "assets/images/1798725444441-photos-2.jpg"
+    ],
+    "id": 1798725444441,
+    "facebook_label": "Facebook - R4D"
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rendez vous moto mensuel",
+    "departement": "67",
+    "ville": "Sélestat",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2027-04-25",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-05-30",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-06-27",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-07-25",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-29",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-09-26",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-31",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-11-28",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-12-26",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2027-04-25",
+    "heureDebut": "09:00",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "Motos Anciennes, véhicules des années 70 à la fin des années 90",
+    "localisation_detail": "5 Rue Jacques Taurellus 67600 Sélestat, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/selestat/5-rue-jacques-taurellus?to=place.ChIJGdU1g-1EkUcRmTyc4sV82l4",
+    "site": "",
+    "mail": "bayard67@hotmail.fr",
+    "tel": "06 01 67 63 06",
+    "organisateur": "Motos Anciennes Centre Alsace",
+    "recurrence": "Tous les Derniers Dimanche du mois, Toute l'année.",
+    "instagram": "",
+    "facebook": "https://fr-fr.facebook.com/people/Motos-Anciennes-Centre-Alsace/100064389173869/",
+    "important": "",
+    "focus": "",
+    "restauration": false,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1798725446441-flyer.jpg",
+    "photos": [
+      "assets/images/1798725446441-photos-1.jpg"
+    ],
+    "id": 1798725446441
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Team des sportives d'alsace",
+    "departement": "68",
+    "ville": "Lutterbach",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2027-04-25",
+        "heureDebut": "09:00",
+        "heureFin": "14:30",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": ""
+      },
+      {
+        "date": "2027-05-30",
+        "heureDebut": "09:00",
+        "heureFin": "14:30",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": ""
+      },
+      {
+        "date": "2027-06-27",
+        "heureDebut": "09:00",
+        "heureFin": "14:30",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": ""
+      },
+      {
+        "date": "2027-07-25",
+        "heureDebut": "09:00",
+        "heureFin": "14:30",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": ""
+      },
+      {
+        "date": "2027-08-29",
+        "heureDebut": "09:00",
+        "heureFin": "14:30",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": ""
+      },
+      {
+        "date": "2027-09-26",
+        "heureDebut": "09:00",
+        "heureFin": "14:30",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": ""
+      },
+      {
+        "date": "2027-10-31",
+        "heureDebut": "09:00",
+        "heureFin": "14:30",
+        "dateFin": "",
+        "theme": "",
+        "theme_photo": ""
+      }
+    ],
+    "date": "2027-04-25",
+    "heureDebut": "09:00",
+    "heureFin": "14:30",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "Exposition de voitures/motos sportives ",
+    "localisation_detail": "Cité de l'Habitat 68460 Lutterbach, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/lutterbach/cite-de-lhabitat?to=place.EixDaXTDqSBkZSBsJ0hhYml0YXQsIDY4NDYwIEx1dHRlcmJhY2gsIEZyYW5jZSIuKiwKFAoSCZElnXSahJFHEcp9eVC0mX5OEhQKEgnRW-s9l4SRRxEgNTmauV8KBA",
+    "site": "",
+    "mail": "",
+    "tel": "",
+    "organisateur": "Team des sportives d'alsace",
+    "recurrence": "Les Derniers Dimanche du mois, d'Avril à Octobre",
+    "instagram": "https://www.instagram.com/p/DWhiEA2DTtt/",
+    "facebook": "https://www.facebook.com/groups/392772617817187",
+    "important": "",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "",
+    "show": true,
+    "show_detail": "Baptêmes gratuit",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1798725447441-flyer.jpg",
+    "photos": [
+      "assets/images/1798725447441-photos-1.jpg",
+      "assets/images/1798725447441-photos-2.jpg"
+    ],
+    "id": 1798725447441
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rassemblement Mensuel de Voiture Anciennes",
+    "departement": "90",
+    "ville": "Belfort",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2027-04-25",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-05-30",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-06-27",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-07-25",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-29",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-09-26",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-31",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-11-28",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2027-04-25",
+    "heureDebut": "10:00",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "",
+    "localisation_detail": "Faubourg de France 90000 Belfort, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/bourgogne-franche-comte/belfort/faubourg-de-france?to=place.EiRGYmcgZGUgRnJhbmNlLCA5MDAwMCBCZWxmb3J0LCBGcmFuY2UiLiosChQKEgl1WRBbnjySRxEFBxIFPgnPrRIUChIJ4UhO_Hg7kkcR0FANszTOCQQ",
+    "site": "",
+    "mail": "secretariatbelfortautoretro@yahoo.com",
+    "tel": "06 95 11 74 97",
+    "organisateur": "Belfort Auto Retro",
+    "recurrence": "Les derniers dimanche du mois de Mars à Novembre",
+    "instagram": "",
+    "facebook": "https://www.facebook.com/pg/BelfortAutoRetro",
+    "important": "",
+    "focus": "",
+    "restauration": false,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1798725448441-flyer.jpg",
+    "photos": [
+      "assets/images/1798725448441-photos-1.jpg"
+    ],
+    "id": 1798725448441
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rencontres mensuelles de véhicules de collection",
+    "departement": "67",
+    "ville": "Bernolsheim",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2027-04-25",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-05-30",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-06-27",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-07-25",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-29",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-09-26",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-31",
+        "heureDebut": "10:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2027-04-25",
+    "heureDebut": "10:00",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "Rencontres mensuelles de véhicules de collection : voitures, yougtimers, deux-roues, tracteurs, camions, autocars...",
+    "localisation_detail": "Super U 20 Rte de Brumath BP 20, 67170 Bernolsheim, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/bernolsheim/super-u?to=place.ChIJ5UACFwC_lkcRLlhR4tTEV2A",
+    "site": "https://www.europ-classic-motors.fr/",
+    "mail": "contact@europ-classic-motors.com",
+    "tel": "06.20.40.94.66.",
+    "organisateur": "Europ Classic Motors",
+    "recurrence": "Les 4èmes Dimanche du mois, de Mars à Octobre",
+    "instagram": "",
+    "facebook": "https://www.facebook.com/people/Europ-Classic-Motors/100089664198149/",
+    "important": "",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "Buvette",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "",
+    "photos": [],
+    "id": 1798725449441
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Youngtimers Club, Rassemblement de Voitures Pas Si Anciennes !",
+    "departement": "67",
+    "ville": "Geispolsheim",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2027-05-01",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-06-05",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-07-03",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-07",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-09-04",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-02",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-11-06",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-12-04",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2027-05-01",
+    "heureDebut": "09:30",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "Le rendez-vous mensuel des amoureux des véhicules des années 70 à la fin des années 90, le Youngtimers Club : Alsace se tient chez Tacot au 13, rue du Pont du Péage à Geispolsheim, tous les premiers samedi du mois. Café offert sur place, visite du showroom et de la galerie, remplis de miniatures",
+    "localisation_detail": "13 Rue du Pont-du-Péage 67118 Geispolsheim, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/geispolsheim/13-rue-du-pont-du-peage?to=place.ChIJocWsCXPKlkcR_R54SMC3lkU",
+    "site": "",
+    "mail": "contact.tacot@gmail.com",
+    "tel": "03 90 40 70 00",
+    "organisateur": "Tacot et le magazine Youngtimers",
+    "recurrence": "Rendez-vous tous les premiers samedi du mois de mars à décembre",
+    "instagram": "",
+    "facebook": "https://www.facebook.com/YoungtimersAlsace/",
+    "important": "",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": " Café et boissons ",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1798725450441-flyer.jpg",
+    "photos": [
+      "assets/images/1798725450441-photos-1.jpg"
+    ],
+    "id": 1798725450441
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Retrorencard Alsace",
+    "departement": "67",
+    "ville": "Dorlisheim",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2027-05-02",
+        "heureDebut": "09:30",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-06-06",
+        "heureDebut": "09:30",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-07-04",
+        "heureDebut": "09:30",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-01",
+        "heureDebut": "09:30",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-09-05",
+        "heureDebut": "09:30",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-03",
+        "heureDebut": "09:30",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-11-07",
+        "heureDebut": "09:30",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-12-05",
+        "heureDebut": "09:30",
+        "heureFin": "12:30",
+        "dateFin": ""
+      }
+    ],
+    "date": "2027-05-02",
+    "heureDebut": "09:30",
+    "heureFin": "12:30",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "réservé aux véhicules tout types de + de 30 ans",
+    "localisation_detail": "Cinéma Cinéville Le Trèfle Zone de loisir Le Trèfle 1 place de l'Éléphant, 67120 Dorlisheim, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/dorlisheim/cinema-cineville-le-trefle?to=place.ChIJR0XM_XiylkcRN7d0VsCCTpk",
+    "site": "http://www.retrorencard-alsace.org",
+    "mail": "fabrice.reithofer@laposte.net",
+    "tel": "06 86 55 00 56",
+    "organisateur": "Retrorencard Alsace",
+    "recurrence": "Tous les 1ers Dimanche du mois, Toute l'année.",
+    "instagram": "https://www.instagram.com/retrorencard/",
+    "facebook": "https://www.facebook.com/retrorencardstrasbourgofficiel",
+    "important": "",
+    "focus": "",
+    "restauration": false,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1798725451441-flyer.jpg",
+    "photos": [],
+    "id": 1798725451441
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rassemblement Let' s Go en Auto",
+    "departement": "68",
+    "ville": "Altkirch",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2027-05-02",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-06-06",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-07-04",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-01",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-09-05",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-03",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-11-07",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-12-05",
+        "heureDebut": "09:00",
+        "heureFin": "13:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2027-05-02",
+    "heureDebut": "09:00",
+    "heureFin": "13:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "rassemblement tous types de véhicules( anciens, yougtimers, sportives, américaines...)",
+    "localisation_detail": "E.Leclerc ALTKIRCH Rte de Mulhouse, 68130 Altkirch, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/altkirch/e.leclerc-altkirch?to=place.ChIJ6Xjo8B6OkUcRI7sNb475aSE",
+    "site": "",
+    "mail": "",
+    "tel": "",
+    "organisateur": "Romain Bissel",
+    "recurrence": "Les 1ers Dimanche du mois, de Mars à Décembre",
+    "instagram": "https://www.instagram.com/lets.goauto/",
+    "facebook": "https://www.facebook.com/people/lets-go-en-auto/100095429740606/?utm_source=ig&utm_medium=social&utm_content=link_in_bio",
+    "important": "",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "café, boissons et sandwich sur place",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": true,
+    "flyer": "assets/images/1798725452441-flyer.jpg",
+    "photos": [
+      "assets/images/1798725452441-photos-1.jpg"
+    ],
+    "id": 1798725452441
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rassemblement mensuel du Colmar Auto Rétro",
+    "departement": "68",
+    "ville": "Colmar",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2027-05-02",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-06-06",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-07-04",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-01",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-09-05",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-03",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-11-07",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-12-05",
+        "heureDebut": "09:00",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2027-05-02",
+    "heureDebut": "09:00",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "30 ans ou prestiges",
+    "localisation_detail": "E.Leclerc COLMAR 111 Rte de Neuf-Brisach, 68000 Colmar, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/colmar/e.leclerc-colmar?to=place.ChIJHbyGEFVvkUcRwD2ht-Bs4y8",
+    "site": "https://colmar-auto-retro.org/",
+    "mail": "",
+    "tel": "",
+    "organisateur": "Colmar Auto Rétro",
+    "recurrence": "Tous les 1ers Dimanche du mois, Toute l'année",
+    "instagram": "",
+    "facebook": "https://www.facebook.com/ColmarAutoRetro/",
+    "important": "",
+    "focus": "",
+    "restauration": false,
+    "restauration_detail": "",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1798725453441-flyer.jpg",
+    "photos": [
+      "assets/images/1798725453441-photos-1.jpg"
+    ],
+    "id": 1798725453441
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rencontre Mensuelle Autocars Anciens de France",
+    "departement": "67",
+    "ville": "Wissembourg",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2027-05-02",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-06-06",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-07-04",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-01",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-09-05",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-03",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      }
+    ],
+    "date": "2027-05-02",
+    "heureDebut": "10:00",
+    "heureFin": "12:30",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "",
+    "localisation_detail": "Conservatoire des Transports / Autocars Anciens de France Rue de Lauterbourg Altenstadt, 67160 Wissembourg, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/wissembourg/conservatoire-des-transports-autocars-anciens-de-france?navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location&to=place.ChIJ37O9tCb3lkcRwfmW3u0MP-M",
+    "site": "https://autocarsanciensdefrance.fr/",
+    "mail": "aaf67160@gmx.fr",
+    "tel": "",
+    "organisateur": "Autocars Anciens de France",
+    "recurrence": "Tous les 1er dimanche du mois de mars à novembre",
+    "instagram": "",
+    "facebook": "",
+    "important": "Le conservatoire des transports est ouvert à la visite les dimanches et jours férié",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "Buvette : café, jus de fruits, softs, bière…",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1798725454441-flyer.jpg",
+    "photos": [],
+    "id": 1798725454441
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rencontres mensuelles du Sport Auto Passion de l’outre forêt",
+    "departement": "67",
+    "ville": "Betschdorf",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2027-05-23",
+        "heureDebut": "09:45",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-06-27",
+        "heureDebut": "09:45",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-07-25",
+        "heureDebut": "09:45",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-22",
+        "heureDebut": "09:45",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-09-26",
+        "heureDebut": "09:45",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-24",
+        "heureDebut": "09:45",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2027-05-23",
+    "heureDebut": "09:45",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "",
+    "localisation_detail": "12 Rue du Bannholz 67660 Betschdorf, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/betschdorf/12-rue-du-bannholz?to=place.ChIJ9cOv4WPulkcRHASsTdoaUdM",
+    "site": "",
+    "mail": "",
+    "tel": "06 80 32 84 18",
+    "organisateur": "Sport Auto Passion de l'Outre Foret",
+    "recurrence": "Tous les 4eme dimanches du mois d'avril à octobre",
+    "instagram": "",
+    "facebook": "https://www.facebook.com/p/Sport-Auto-Passion-de-lOutre-Foret-100057634141478/",
+    "facebook_label": "Sport Auto Passion de l'Outre Foret",
+    "important": "",
+    "focus": "Pour cette 1èred ‘avril nous aurons l’honneur d’accueillir le club « Triumph Alsace » ainsi que le section alsacienne du « MG Club de France ». Donc une spéciale Anglaises…\nPuis en mai, nous accueillerons à nouveau la section Alsacienne du club BMW Série Z ainsi que tous les cabriolets de la marque Munichoise….\nPuis Spéciale Alpine en juillet et Porsche en septembre. ",
+    "restauration": true,
+    "restauration_detail": "Café offert au exposant",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1798725455441-flyer.jpg",
+    "photos": [],
+    "id": 1798725455441
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rendez vous mensuel de Haguenau",
+    "departement": "67",
+    "ville": "Haguenau",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2027-04-18",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-05-16",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-06-20",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-07-18",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-15",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-09-19",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-17",
+        "heureDebut": "09:30",
+        "heureFin": "12:00",
+        "dateFin": ""
+      }
+    ],
+    "date": "2027-04-18",
+    "heureDebut": "09:30",
+    "heureFin": "12:00",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": true,
+    "vehicules_detail": "",
+    "localisation_detail": "Parking Vieille-Île Rue de la Vieille Île, 67500 Haguenau, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/haguenau/parking-vieille-ile?navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location&to=place.ChIJ3fPAz9nqlkcR4fGXRBlRjpg",
+    "site": "",
+    "mail": "",
+    "tel": "",
+    "organisateur": "Alsace Nord Passion Automobile ",
+    "recurrence": "Tous les 3eme dimanche du mois d'avril à octobre",
+    "instagram": "https://www.instagram.com/anpa_67500",
+    "facebook": "https://www.facebook.com/ANPA67500/",
+    "instagram_label": "Alsace Nord Passion Automobile ",
+    "facebook_label": "Alsace Nord Passion Automobile ",
+    "important": "Nous vous remercions de bien vouloir respecter le règlement ainsi que les décisions des organisateurs. Tout manquement aux règles entraînera l'exclusion de l'événement",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "Buvette sur place",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1798725456441-flyer.jpg",
+    "photos": [
+      "assets/images/1798725456441-photos-1.jpg"
+    ],
+    "id": 1798725456441
+  },
+  {
+    "type": "rassemblement",
+    "titre": "Rencontre Mensuelle véhicules de collection",
+    "departement": "67",
+    "ville": "Brumath",
+    "tarif": "gratuit",
+    "dates": [
+      {
+        "date": "2027-04-25",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-05-23",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-06-27",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-07-25",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-08-22",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-09-26",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      },
+      {
+        "date": "2027-10-24",
+        "heureDebut": "10:00",
+        "heureFin": "12:30",
+        "dateFin": ""
+      }
+    ],
+    "date": "2027-04-25",
+    "heureDebut": "10:00",
+    "heureFin": "12:30",
+    "vehicules": [
+      "Voitures",
+      "Motos"
+    ],
+    "vehicules_anciens": true,
+    "vehicules_modernes": false,
+    "vehicules_detail": "",
+    "localisation_detail": "20 Rte de Brumath 67170 Bernolsheim, France",
+    "waze": "https://www.waze.com/fr/live-map/directions/fr/grand-est/bernolsheim/20-rte-de-brumath?to=place.ChIJdTX5N1m-lkcR4Ph5CwPLfGM",
+    "site": "https://www.europ-classic-motors.fr/",
+    "mail": "",
+    "tel": "",
+    "organisateur": "Association Europ Classic Motors",
+    "recurrence": "Tous les 4eme dimanche du mois de mars à octobre",
+    "instagram": "",
+    "facebook": "",
+    "important": "",
+    "focus": "",
+    "restauration": true,
+    "restauration_detail": "Food Truck",
+    "show": false,
+    "show_detail": "",
+    "afterwork_dj": false,
+    "afterwork_dj_detail": "",
+    "animations": false,
+    "animations_detail": "",
+    "balade": false,
+    "balade_detail": "",
+    "publie": true,
+    "visite": false,
+    "flyer": "assets/images/1798725801357-flyer.jpg",
+    "photos": [
+      "assets/images/1798725801357-photos-1.jpg"
+    ],
+    "id": 1798725801357
+  }
+]
