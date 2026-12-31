@@ -15,7 +15,7 @@ function closeLightbox() {
 }
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
 
-/*! © 2026 Club AutoMoto 24/7 | ThomsFR | clubautomoto247.github.io */
+/*! © 2026 Club AutoMoto 24/7 | ThomsFR | clubautomoto-247.pages.dev */
 const REPO = 'clubautomoto247/clubautomoto-247';
 const DATA_PATH = 'data/events.json';
 const INSTA_URL = 'https://www.instagram.com/club.automoto.247';
@@ -309,7 +309,7 @@ function generateStory(eventId, dateStr) {
     ctx.fillStyle=tColor;ctx.textAlign='right';ctx.fillText(tLabel,W-55,988);
 
     // URL
-    ctx.font='400 36px Outfit,sans-serif';ctx.fillStyle='rgba(168,136,212,0.5)';ctx.textAlign='center';ctx.fillText('clubautomoto247.github.io',W/2,1880);
+    ctx.font='400 36px Outfit,sans-serif';ctx.fillStyle='rgba(168,136,212,0.5)';ctx.textAlign='center';ctx.fillText('clubautomoto-247.pages.dev',W/2,1880);
 
     // TÉLÉCHARGEMENT
     const a=document.createElement('a');
