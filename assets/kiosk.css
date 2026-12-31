@@ -1,0 +1,452 @@
+/* ═══════════════════════════════════════════════════════════════
+   LE KIOSQUE — Club AutoMoto 24/7
+   L'image du kiosque est la SEULE interface de cette page.
+   Palette : mauve lavande #D8B4FE · argent #C0C0C0 · marron #6B4F3B
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ── PALETTE LOCALE (remplace le mauve du site sur cette page) ── */
+:root{
+  --mauve:#D8B4FE;
+  --mauve-l:#E9D0FF;
+  --mauve-d:#A87FE0;
+  --mauve-glow:rgba(216,180,254,0.28);
+  --mauve-sub:rgba(216,180,254,0.09);
+  --mauve-b:rgba(216,180,254,0.22);
+  --mauve-b2:rgba(216,180,254,0.38);
+  --border:rgba(216,180,254,0.1);
+  --border2:rgba(216,180,254,0.18);
+  --silver:#C0C0C0;
+  --silver-b:rgba(192,192,192,0.35);
+  --brown:#6B4F3B;
+  --brown-l:#8A6A52;
+  --brown-d:#4A3527;
+}
+body{padding-top:0}
+
+/* ── SCÈNE DU KIOSQUE ────────────────────────────────────────── */
+.kiosk-stage{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100dvh;padding:.8rem clamp(.75rem,2vw,1.5rem)}
+.kiosk-frame{position:relative;width:min(calc(100vw - 1.5rem),calc((100dvh - 120px) * 0.7464));aspect-ratio:1084/1451;container-type:inline-size;border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.7),0 0 0 1px var(--silver-b)}
+/* ── MOBILE / TABLETTE : CADRE AU MAXIMUM ─────────────────────
+   Ratio de la photo VERROUILLÉ à 1084/1451 (le plan 3D et les
+   hotspots s'y calent — le changer déformerait l'image et
+   désalignerait les zones cliquables). Sur téléphone, la LARGEUR
+   est donc la seule voie d'agrandissement : marges du stage quasi
+   nulles (full-bleed sûr grâce au border-radius du cadre) et marge
+   de hauteur réduite à 48px — 100dvh inclut déjà la barre du
+   navigateur. Desktop (> 900 px) : valeurs ci-dessus, inchangées. */
+@media(max-width:900px){
+  .kiosk-stage{padding:.5rem .3rem}
+  .kiosk-frame{width:min(calc(100vw - .6rem),calc((100dvh - 48px) * 0.7464))}
+}
+.kiosk-frame img:not(.leaflet-tile){width:100%;height:100%;display:block;border-radius:14px;-webkit-user-drag:none;user-select:none}
+/* Les tuiles Leaflet injectées dans le cadre ne doivent pas hériter du
+   style de la photo : shadow noire (losanges aux intersections des tuiles)
+   ni width/height 100 % qui les déforme. */
+.k3d-map img.leaflet-tile{border-radius:0;box-shadow:none;-webkit-user-drag:auto}
+/* Deux thèmes de carte, sobres : sombre par défaut (tuiles OSM grisées et
+   fondues — discret, sans clé API, contrairement à CartoDB), clair sur
+   demande (légèrement désaturées). Le choix est mémorisé en localStorage
+   et appliqué par kiosk3d.js via la classe .map-light. */
+.k3d-map img.leaflet-tile{filter:grayscale(.85) brightness(.72) contrast(1.08)}
+.k3d-map.map-light img.leaflet-tile{filter:saturate(.82) brightness(.98)}
+.k3d-map.map-light{background:linear-gradient(160deg,rgba(137,49,111,.10),rgba(240,238,232,.82) 30%)}
+
+/* ── VOILE : à la sélection, l'objet reste éclairé, le reste s'efface ── */
+.kiosk-dim{position:absolute;inset:0;z-index:3;border-radius:14px;background:rgba(8,6,17,.78);opacity:0;pointer-events:none;transition:opacity .5s ease}
+.kiosk-dim.on{opacity:1}
+/* en 3D le voile est plus léger : le « verre » du hologramme prend le
+   relais pour l'obscurité — l'objet zoomé doit rester lisible derrière */
+body.k3d-on .kiosk-dim{background:rgba(8,6,17,.5)}
+
+/* ── ZONES CLICABLES : la surbrillance suit la silhouette ────── */
+.kiosk-spots{position:absolute;inset:0;z-index:4}
+.kiosk-spot{position:absolute;display:block;border:0;padding:0;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent}
+
+/* la lueur est portée par ::before, découpé à la silhouette de l'objet
+   (le label ::after reste dehors du clip et n'est pas tronqué) */
+.kiosk-spot::before{content:'';position:absolute;inset:0;opacity:0;transition:opacity .25s;pointer-events:none}
+.kiosk-spot:hover::before,.kiosk-spot:focus-visible::before{opacity:1;background:radial-gradient(ellipse at center,rgba(216,180,254,.20) 0%,rgba(216,180,254,.08) 55%,transparent 80%);filter:drop-shadow(0 0 8px rgba(216,180,254,.35))}
+.kiosk-spot.active::before{opacity:1;background:radial-gradient(ellipse at center,rgba(216,180,254,.32) 0%,rgba(216,180,254,.16) 55%,transparent 82%);filter:drop-shadow(0 0 12px rgba(216,180,254,.5))}
+
+/* chaque silhouette est découpée à la forme de son objet */
+.kiosk-spot[data-action="shops"]::before{clip-path:polygon(5% 12%,97% 4%,93% 96%,3% 100%)}
+.kiosk-spot[data-action="musees"]::before{clip-path:polygon(2% 12%,98% 2%,96% 96%,2% 90%)}
+.kiosk-spot[data-action="carte"]::before{clip-path:polygon(3% 8%,97% 2%,95% 96%,3% 92%)}
+
+
+.kiosk-spot[data-action="agenda"]::before{clip-path:polygon(3% 30%,30% 2%,97% 22%,94% 98%,5% 86%)}
+.kiosk-spot[data-action="instagram"]::before{clip-path:polygon(6% 22%,42% 0,94% 10%,100% 48%,96% 100%,6% 100%,0 48%)}
+.kiosk-spot[data-action="proposition"]::before{clip-path:polygon(6% 12%,94% 0,90% 94%,2% 100%)}
+.kiosk-spot[data-action="loisirs"]::before{clip-path:polygon(8% 0,98% 14%,86% 98%,2% 84%)}
+
+/* étiquette au survol (desktop uniquement — cachée sur tactile) */
+.kiosk-spot::after{content:attr(data-label);position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap;font-size:.72rem;font-weight:600;font-family:'Outfit',sans-serif;color:var(--mauve-l);background:rgba(10,8,17,.92);border:1px solid var(--mauve-b2);padding:.4rem .8rem;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+@media(hover:hover) and (pointer:fine){
+  .kiosk-spot:hover::after,.kiosk-spot:focus-visible::after{opacity:1}
+}
+
+/* labels recentrés sur l'objet : carte = centre de l'écran, loisirs = centre de la plaque,
+   musees = centre des vitrines, proposition = centre de la feuille */
+.kiosk-spot[data-action="carte"]::after{left:57%;top:53%}
+.kiosk-spot[data-action="musees"]::after{left:39%;top:73%}
+.kiosk-spot[data-action="loisirs"]::after{left:70%;top:76%}
+.kiosk-spot[data-action="agenda"]::after{left:55%;top:42%}
+.kiosk-spot[data-action="shops"]::after{left:42%;top:32%}
+
+/* cadre étroit (mobile / petite fenêtre) : labels compacts via container query */
+@container (max-width:440px){
+  .kiosk-spot::after{font-size:.62rem;padding:.3rem .55rem}
+}
+
+/* ── ZONES CLICABLES : le survol illuminne la silhouette de l'objet ──
+   (les icônes d'œil ont été supprimées : le nom de la catégorie
+   dans le label suffit à identifier la zone) */
+.kiosk-spots{position:absolute;inset:0;z-index:4}
+
+/* ── SURBRILLANCE : tous les objets cliquables illuminés ───────
+   (.kiosk-spots.showall activé par le bouton ✨) */
+.kiosk-spots.showall .kiosk-spot::before{opacity:1;background:radial-gradient(ellipse at center,rgba(216,180,254,.16) 0%,rgba(216,180,254,.07) 55%,transparent 82%);filter:drop-shadow(0 0 8px rgba(216,180,254,.32));transition:opacity .4s}
+.kiosk-spots.showall .kiosk-spot::after{opacity:1;transition:opacity .4s}
+
+/* ── GROUPE VISION : version classique + œil, EMPILÉS sous la clé ──
+   à molette de l'image : visible mais discret. Le bouton œil est une
+   icône seule (style « oeil barré » du dossier icones/) : barré quand
+   les zones sont masquées, ouvert quand elles sont révélées. */
+.kiosk-vision{position:absolute;z-index:6;left:2%;top:85.5%;display:flex;flex-direction:column;align-items:flex-start;gap:.3rem;font-family:'Outfit',sans-serif}
+.kiosk-vbtn{display:inline-flex;align-items:center;gap:.35rem;padding:.28rem .55rem;border-radius:8px;background:rgba(10,8,17,.72);border:1px solid var(--silver-b);color:var(--silver);font-size:.66rem;font-weight:500;letter-spacing:.02em;cursor:pointer;text-decoration:none;backdrop-filter:blur(3px);transition:background .25s,color .25s,opacity .25s,transform .2s}
+.kiosk-vbtn:hover{background:rgba(137,49,111,.55);color:var(--mauve-l);transform:translateY(-1px)}
+.kiosk-vbtn .vico{font-size:.8rem;line-height:1}
+/* bouton œil : icône seule dans un rond, pas de texte */
+.kiosk-eyebtn{width:30px;height:30px;padding:0;border-radius:50%;justify-content:center}
+.kiosk-eyebtn svg{width:17px;height:17px;display:block}
+.kiosk-eyebtn .eye-open{display:none}
+.kiosk-eyebtn.on .eye-open{display:block}
+.kiosk-eyebtn.on .eye-closed{display:none}
+.kiosk-eyebtn.on{border-color:var(--mauve);color:var(--mauve)}
+/* en spotlight : discret mais toujours lisible et hoverable */
+.kiosk-dim.on ~ .kiosk-vision .kiosk-vbtn{opacity:.55}
+.kiosk-dim.on ~ .kiosk-vision .kiosk-vbtn:hover,
+.kiosk-dim.on ~ .kiosk-vision .kiosk-vbtn:focus-visible{opacity:1}
+/* cadre étroit (mobile) : compact via container query */
+@container (max-width:440px){
+  .kiosk-vbtn{font-size:.56rem;padding:.2rem .45rem;gap:.25rem}
+  .kiosk-eyebtn{width:26px;height:26px}
+  .kiosk-eyebtn svg{width:14px;height:14px}
+}
+
+/* ── PANNEAU D'INFOS : montée douce du bas vers le haut ───────── */
+.kiosk-panel{position:fixed;top:0;right:0;height:100dvh;width:min(440px,100vw);background:linear-gradient(160deg,var(--mauve-sub),rgba(16,13,30,.97) 32%);border-left:1px solid var(--silver-b);opacity:0;transform:translateY(42px);transform-origin:center bottom;transition:opacity .5s cubic-bezier(.22,.61,.36,1),transform .5s cubic-bezier(.22,.61,.36,1);z-index:9500;display:flex;flex-direction:column;overflow-y:auto;box-shadow:-14px 0 50px rgba(0,0,0,.6);pointer-events:none}
+.kiosk-panel.open{opacity:1;transform:translateY(0);pointer-events:auto}
+/* Réouverture directe depuis la fiche complète : pas de glissement/fondu */
+.kiosk-panel.no-anim{transition:none}
+
+.kp-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem 1.2rem .8rem;position:sticky;top:0;background:linear-gradient(160deg,var(--mauve-sub),rgba(16,13,30,.97) 32%)}
+.kp-head h2{font-family:Syne,sans-serif;font-size:1.05rem;font-weight:700;color:var(--mauve-l);margin:0}
+.kp-head p{margin:.15rem 0 0;font-size:.72rem;color:var(--txt-d)}
+.kp-close{flex-shrink:0;width:34px;height:34px;border-radius:50%;border:1px solid var(--silver-b);background:var(--brown-d);color:var(--silver);font-size:1rem;cursor:pointer;transition:all .2s}
+.kp-close:hover{color:#fff;border-color:var(--mauve-b2);background:var(--mauve-d)}
+.kp-list{padding:.4rem 1.2rem;display:flex;flex-direction:column;gap:.55rem}
+.kp-empty{font-size:.8rem;color:var(--txt-d);padding:.6rem 0}
+
+/* Barre de filtres de l'agenda (dept + tarif) */
+.kp-filters{display:flex;flex-direction:column;gap:.5rem;padding:.15rem 1.2rem .7rem}
+.kp-fgroup{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.kp-flabel{flex-shrink:0;min-width:2.6rem;font-size:.6rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--txt-d)}
+.kp-fbtn{font-family:inherit;font-size:.72rem;font-weight:600;color:var(--silver);background:rgba(216,180,254,.06);border:1px solid var(--border2);border-radius:999px;padding:.3rem .75rem;cursor:pointer;transition:border-color .2s,background .2s,color .2s,box-shadow .2s}
+.kp-fbtn:hover{border-color:var(--mauve-b2);color:var(--mauve-l)}
+.kp-fbtn.on{color:#fff;background:linear-gradient(135deg,rgba(216,180,254,.32),rgba(216,180,254,.14));border-color:var(--mauve-b2);box-shadow:0 0 12px var(--mauve-glow)}
+
+
+
+/* ligne d'élément */
+.kp-row{display:flex;align-items:center;gap:.8rem;background:linear-gradient(135deg,rgba(216,180,254,.07),rgba(13,10,24,.55) 45%);border:1px solid var(--border2);border-radius:12px;padding:.6rem .8rem;transition:border-color .25s,box-shadow .25s,transform .25s}
+.kp-row:hover{border-color:var(--mauve-b2);box-shadow:0 0 16px var(--mauve-glow);transform:translateY(-1px)}
+.kp-date{flex-shrink:0;width:44px;text-align:center;background:var(--brown-d);border-radius:8px;padding:.3rem .2rem;line-height:1.15}
+.kp-date .d{display:block;font-family:Syne,sans-serif;font-weight:700;font-size:1rem;color:var(--txt)}
+.kp-date .m{display:block;font-size:.6rem;color:var(--silver);text-transform:uppercase;letter-spacing:.08em}
+/* Vignette photo/flyer avec la date superposée en pastille */
+.kp-thumb-wrap{position:relative;flex-shrink:0;width:56px;height:56px}
+.kp-thumb{width:56px;height:56px;object-fit:cover;border-radius:10px;border:1px solid var(--mauve-b);display:block;background:var(--brown-d)}
+.kp-thumb-date{position:absolute;left:3px;bottom:3px;background:rgba(13,10,24,.88);border:1px solid var(--mauve-b2);border-radius:6px;padding:.08rem .32rem;font-size:.55rem;font-weight:600;color:var(--mauve-l);line-height:1.25;letter-spacing:.03em;text-transform:uppercase}
+.kp-thumb-date b{font-family:Syne,sans-serif;font-weight:700;font-size:.62rem}
+.kp-info{flex:1;min-width:0}
+.kp-info h4{margin:0;font-size:.85rem;font-weight:600;color:var(--txt);line-height:1.25}
+.kp-info span{display:block;font-size:.7rem;color:var(--txt-d);margin-top:.1rem}
+.kp-badge{flex-shrink:0;font-size:.62rem;font-weight:600;padding:.25rem .55rem;border-radius:6px;background:var(--brown);color:var(--silver)}
+.kp-badge.b-gratuit{background:rgba(126,224,176,.12)!important;color:#7EE0B0!important;border:1px solid rgba(126,224,176,.25)!important}
+.kp-badge.b-payant{background:rgba(216,180,254,.1)!important;color:var(--mauve-l)!important;border:1px solid var(--mauve-b)!important}
+.kp-badge.b-mixte{background:rgba(255,205,120,.1)!important;color:#FFCD78!important;border:1px solid rgba(255,205,120,.25)!important}
+/* badge « professionnel » (panneau Pros) : doré/bronze assorti au site */
+.kp-badge.b-pro{background:rgba(232,184,74,.12)!important;color:#e8b84a!important;border:1px solid rgba(232,184,74,.3)!important}
+/* badges véhicules (fiche compacte) : même logique que le site -
+   brun = anciennes, bleu = modernes - adaptés au thème sombre du kiosque */
+.kp-badge.b-ancien{background:rgba(107,79,59,.3)!important;color:#E5D5C5!important;border:1px solid rgba(107,79,59,.65)!important}
+.kp-badge.b-moderne{background:rgba(26,58,107,.28)!important;color:#9CC3E8!important;border:1px solid rgba(60,100,160,.55)!important}
+/* badge « vérifié » (fiche compacte) : signal de crédibilité, affiché
+   uniquement quand l'événement a été vérifié par le club (e.visite) */
+.kp-badge.b-verifie{background:rgba(126,224,176,.14)!important;color:#7EE0B0!important;border:1px solid rgba(126,224,176,.35)!important}
+.kp-badge.b-nonverifie{background:rgba(248,113,113,.12)!important;color:#f87171!important;border:1px solid rgba(248,113,113,.3)!important}
+/* ligne cliquable (agenda → fiche détaillée) */
+.kp-row-click{cursor:pointer}
+.kp-go{flex-shrink:0;color:var(--mauve-l);opacity:.5;font-size:1.1rem;line-height:1;transition:opacity .2s,transform .2s}
+.kp-row-click:hover .kp-go{opacity:1;transform:translateX(2px)}
+/* fiche détaillée d'un rassemblement */
+.kp-back{display:inline-block;background:none;border:none;color:var(--mauve-l);font-size:.66rem;font-weight:600;cursor:pointer;padding:0;margin-bottom:.2rem;letter-spacing:.03em}
+.kp-back:hover{color:#fff}
+.kp-ev-body{padding:.4rem 1.2rem;display:flex;flex-direction:column;gap:.7rem}
+.kp-ev-hero img{width:100%;height:150px;object-fit:cover;border-radius:12px;border:1px solid var(--mauve-b);display:block;background:var(--brown-d)}
+/* en 3D l'écran est DANS le cadre : la règle .kiosk-frame img{height:100%}
+   (ligne 41) gagnerait sans cette surcouche plus spécifique */
+.kiosk-frame .kp-ev-hero img{height:150px}
+.kp-ev-lines{display:flex;flex-direction:column;gap:.45rem}
+.kp-ev-line{font-size:.74rem;color:var(--txt-d);line-height:1.45;display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.kp-ev-line b{color:var(--txt)}
+/* ligne véhicules : chips badge + détail sur sa propre ligne */
+.kp-ev-veh{gap:.3rem}
+.kp-ev-veh .kp-badge{display:inline-flex;align-items:center;gap:.32rem}
+.kp-ev-veh .vic{width:12px;height:12px;flex-shrink:0}
+.kp-ev-veh-d{flex-basis:100%;font-size:.68rem;color:var(--txt-d);margin-top:.1rem}
+.kp-ev-acc{font-size:.76rem;color:var(--mauve-l);font-style:italic;margin:0;line-height:1.5}
+.kp-ev-desc{font-size:.72rem;color:var(--txt-d);margin:0;line-height:1.55}
+/* ligne « Crédit photos » (fiche compacte) : mention discrète sous la description */
+.kp-ev-credit{font-size:.68rem;color:var(--txt-m);margin:0;line-height:1.5}
+/* ligne « Important » (fiche compacte) : encadré ambre discret pour
+   attirer l'œil sans surcharger la fiche */
+.kp-ev-important{font-size:.72rem;color:#FFCD78;background:rgba(255,205,120,.07);border:1px solid rgba(255,205,120,.22);border-radius:8px;padding:.45rem .6rem;line-height:1.45;display:flex;gap:.4rem;align-items:flex-start}
+.kp-ev-important b{color:#FFCD78}
+/* ── HORAIRES (fiche compacte musée / loisir) ─────────────────
+   Bloc dédié : titre + grille jour/heure, jour actuel surligné.
+   Repli texte libre (sauts de ligne préservés) si non parsable. */
+.kp-horaires{background:rgba(216,180,254,.05);border:1px solid var(--mauve-b);border-radius:12px;padding:.6rem .75rem}
+.kp-h-title{font-size:.62rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--mauve-l);margin-bottom:.45rem}
+.kp-h-grid{display:flex;flex-direction:column;gap:.22rem}
+.kp-h-row{display:flex;justify-content:space-between;align-items:baseline;gap:.7rem;font-size:.74rem;padding:.14rem .4rem;border-radius:6px}
+.kp-h-jour{color:var(--txt-d);font-weight:600;flex-shrink:0}
+.kp-h-heure{color:var(--txt);font-variant-numeric:tabular-nums;text-align:right}
+.kp-h-ferme{color:#f87171;font-weight:600}
+.kp-h-today{background:rgba(216,180,254,.13)}
+.kp-h-today .kp-h-jour{color:var(--mauve-l)}
+.kp-h-today .kp-h-jour::after{content:" · aujourd'hui";font-weight:400;opacity:.75;font-size:.66rem}
+.kp-h-label{font-size:.66rem;font-weight:700;color:var(--mauve-l);margin-top:.3rem;letter-spacing:.03em}
+.kp-h-note{font-size:.66rem;color:var(--txt-d);opacity:.8;font-style:italic;margin-left:.4rem}
+.kp-h-free{font-size:.74rem;color:var(--txt-d);line-height:1.55;white-space:pre-line}
+/* Horaire du jour (fiche compacte) : valeur mise en avant, lisible de
+   loin - gras + chiffres tabulaires, comme les heures des lignes. */
+.kp-h-today-line{padding:.12rem .15rem 0}
+.kp-h-today-val{font-size:1rem;font-weight:700;color:var(--txt);font-variant-numeric:tabular-nums}
+/* Bloc horaires cliquable : la fiche compacte renvoie vers la vue
+   « tous les horaires » (jour par jour, en grand). */
+.kp-horaires.kp-h-open{cursor:pointer;transition:border-color .15s ease,background .15s ease}
+.kp-horaires.kp-h-open:hover{border-color:var(--mauve);background:rgba(216,180,254,.1)}
+.kp-h-more{float:right;font-size:.6rem;font-weight:600;letter-spacing:.02em;text-transform:none;color:var(--mauve);opacity:.9}
+/* Vue « tous les horaires » : mêmes lignes que le bloc compact mais
+   agrandies pour une lecture de loin, plages dépliées jour par jour. */
+.kp-h-full{padding:.15rem 0}
+.kp-h-grid-full{gap:.42rem}
+.kp-h-full .kp-h-row{font-size:.95rem;padding:.4rem .55rem;border-radius:8px}
+.kp-h-full .kp-h-jour,.kp-h-full .kp-h-heure{font-size:.95rem}
+.kp-h-full .kp-h-today .kp-h-jour::after{font-size:.76rem}
+.kp-h-full .kp-h-label{font-size:.8rem;margin-top:.55rem}
+.kp-h-full .kp-h-note{font-size:.76rem;margin:.12rem 0 .12rem .55rem}
+.kp-h-free-full{font-size:.95rem;line-height:1.7}
+.kp-h-full-empty{font-size:.9rem;color:var(--txt-d);padding:.5rem 0}
+/* ── TARIFS (fiche compacte + vue « toutes les offres ») ──────
+   La ligne tarif de la fiche compacte est cliquable (même principe
+   que les horaires) : un tap ouvre la liste complète des formules,
+   chacune dans un encadré lisible de loin (libellé + détail + prix). */
+.kp-ev-line.kp-t-open{cursor:pointer;transition:color .15s ease}
+.kp-ev-line.kp-t-open:hover{color:var(--mauve-l)}
+.kp-t-more{margin-left:auto;font-size:.6rem;font-weight:600;color:var(--mauve);opacity:.9;white-space:nowrap}
+.kp-t-list{display:flex;flex-direction:column;gap:.5rem;padding:.15rem 0}
+.kp-t-row{display:flex;justify-content:space-between;align-items:flex-start;gap:.8rem;background:rgba(216,180,254,.05);border:1px solid var(--mauve-b);border-radius:12px;padding:.6rem .8rem}
+.kp-t-label{font-size:.92rem;font-weight:700;color:var(--txt);line-height:1.35}
+.kp-t-detail{font-size:.74rem;color:var(--txt-d);margin-top:.15rem;line-height:1.45}
+.kp-t-prix{font-family:Syne,sans-serif;font-weight:700;font-size:1.05rem;color:var(--mauve-l);white-space:nowrap;flex-shrink:0}
+.kp-t-empty{font-size:.9rem;color:var(--txt-d);padding:.5rem 0}
+/* ── DISCLAIMER (non-responsabilité) ──────────────────────────
+   Encadré discret affiché en bas de chaque fiche du kiosque :
+   le club ne garantit pas l'exactitude des informations (horaires,
+   tarifs, dates) - l'utilisateur doit vérifier auprès des
+   organisateurs avant de se déplacer. */
+.kp-disclaimer{margin-top:.9rem;padding:.6rem .8rem;background:rgba(255,170,0,.06);border:1px solid rgba(255,170,0,.2);border-radius:12px;font-size:.68rem;color:var(--txt-d);line-height:1.55}
+.kp-ev-contacts{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin-top:.1rem}
+.kp-ev-chip{font-size:.66rem;font-weight:600;color:var(--mauve-l);background:rgba(216,180,254,.08);border:1px solid var(--mauve-b);border-radius:8px;padding:.3rem .6rem;text-decoration:none;transition:all .2s}
+.kp-ev-chip:hover{background:var(--mauve-d);color:#fff}
+/* bouton Waze (remplace le mail dans la fiche détaillée) */
+.kp-ev-waze{display:inline-flex;align-items:center;gap:.4rem;background:linear-gradient(135deg,var(--mauve-d),#8E5FCB);color:#fff;font-size:.7rem;font-weight:700;letter-spacing:.02em;padding:.5rem .95rem;border-radius:10px;text-decoration:none;border:1px solid var(--mauve-b2);box-shadow:0 4px 16px rgba(168,127,224,.35);transition:all .2s}
+.kp-ev-waze:hover{background:var(--mauve);color:#241536;transform:translateY(-1px);box-shadow:0 6px 20px rgba(216,180,254,.45)}
+/* boutons icônes sociaux (Instagram / Facebook) : carrés 34px, même
+   gabarit que le ✕ - icône seule, libellé au survol (title) */
+.kp-ev-social{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;border:1px solid var(--mauve-b);background:rgba(216,180,254,.08);color:var(--mauve-l);text-decoration:none;transition:all .2s}
+.kp-ev-social svg{width:15px;height:15px;display:block}
+.kp-ev-social:hover{background:var(--mauve-d);color:#fff;border-color:var(--mauve-b2);transform:translateY(-1px);box-shadow:0 4px 14px rgba(168,127,224,.35)}
+.k3d-screen .kp-ev-hero img{border-color:var(--mauve-b2)}
+
+/* pied du panneau : bouton marron + texte argent */
+.kp-foot{margin-top:auto;padding:1rem 1.2rem;display:flex;align-items:center;justify-content:center;gap:.6rem;flex-wrap:wrap}
+.kp-foot a{display:inline-block;text-decoration:none;font-weight:600;font-size:.85rem;color:var(--silver);background:linear-gradient(135deg,var(--brown-l),var(--brown-d));padding:.7rem 1.4rem;border-radius:10px;border:1px solid var(--silver-b);box-shadow:0 6px 20px rgba(0,0,0,.5);transition:transform .2s,box-shadow .2s}
+.kp-foot a:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.6)}
+.kp-foot-signaler{font-family:'Outfit',sans-serif;font-weight:600;font-size:.85rem;color:var(--silver);background:linear-gradient(135deg,var(--brown-l),var(--brown-d));padding:.7rem 1.4rem;border-radius:10px;border:1px solid var(--silver-b);box-shadow:0 6px 20px rgba(0,0,0,.5);cursor:pointer;transition:transform .2s,box-shadow .2s}
+.kp-foot-signaler:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.6)}
+
+/* ── TOAST ───────────────────────────────────────────────────── */
+.kiosk-toast{position:fixed;bottom:1.4rem;left:50%;transform:translate(-50%,120%);background:var(--brown-d);border:1px solid var(--silver-b);color:var(--silver);font-size:.82rem;font-weight:600;padding:.65rem 1.2rem;border-radius:10px;z-index:9600;transition:transform .3s cubic-bezier(.25,.8,.3,1);box-shadow:0 12px 40px rgba(0,0,0,.5);pointer-events:none;white-space:nowrap}
+.kiosk-toast.show{transform:translate(-50%,0)}
+
+/* ── MOBILE / TACTILE : feuille qui monte depuis le bas d'écran ─ */
+@media(max-width:900px){
+  .kiosk-panel{top:auto;bottom:0;height:74dvh;width:100%;border-left:none;border-top:1px solid var(--silver-b);border-radius:16px 16px 0 0;transform:translateY(100%);transform-origin:center bottom;transition:opacity .5s cubic-bezier(.22,.61,.36,1),transform .55s cubic-bezier(.3,.89,.32,1)}
+  .kiosk-panel.open{transform:translateY(0)}
+}
+
+/* ══ PHASE 2 — COUCHE 3D (desktop uniquement) ═══════════════════
+   L'image est une texture 3D : parallaxe au survol, glow silhouette,
+   zoom caméra vers l'objet cliqué. Les spots 2D sont masqués
+   (body.k3d-on) : la couche 3D les remplace à l'écran. */
+body.k3d-on .kiosk-spots{display:none}
+.k3d{position:absolute;inset:0;z-index:2;border-radius:14px}
+.k3d canvas{display:block;width:100%;height:100%;border-radius:14px}
+/* glow « silhouette » : même découpage clip-path que la 2D */
+.k3d-glow{position:absolute;pointer-events:none;opacity:0;mix-blend-mode:screen;transition:opacity .25s;background:radial-gradient(ellipse at center,rgba(216,180,254,.34) 0%,rgba(216,180,254,.14) 55%,transparent 82%);filter:drop-shadow(0 0 10px rgba(216,180,254,.45))}
+.k3d-glow.on{opacity:1}
+/* label au survol : même style que les étiquettes 2D */
+.k3d-label{position:absolute;pointer-events:none;transform:translate(-50%,-50%);white-space:nowrap;font-family:'Outfit',sans-serif;font-size:.72rem;font-weight:600;color:var(--mauve-l);background:rgba(10,8,17,.92);border:1px solid var(--mauve-b2);padding:.4rem .8rem;border-radius:8px;opacity:0;transition:opacity .2s;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.k3d-label.on{opacity:1}
+/* bouton œil en 3D : toutes les zones illuminées (.k3d-all) */
+.k3d-all .k3d-glow,.k3d-all .k3d-label{opacity:1;transition:opacity .4s}
+/* écran/map en cours : glow + labels masqués (.k3d-focus ajouté sur .k3d) */
+.k3d.k3d-focus .k3d-glow,.k3d.k3d-focus .k3d-label{opacity:0;transition:opacity .35s}
+/* cadre étroit : labels compacts (cohérent avec la 2D) */
+@container (max-width:440px){
+  .k3d-label{font-size:.62rem;padding:.3rem .55rem}
+}
+
+/* ══ MODE « JEU VIDÉO » : écran holographique DANS le cadre ═════
+   La caméra s'enfonce sur l'objet (~85 % du cadre) et un écran
+   style rétro-futuriste (bordure mauve, fond sombre, scanlines)
+   s'affiche par-dessus avec les infos — réutilise les classes kp-*
+   de kiosk.js (mêmes lignes, mêmes badges). Fermeture : ✕ / Échap /
+   clic sur l'image → la caméra recule. */
+/* « verre holographique » : le fond est presque transparent et flouté
+   (backdrop-filter) — la photo zoomée transparaît derrière les infos,
+   comme un écran projeté sur l'objet. */
+/* Fond quasi opaque : la photo du kiosque doit rester visible EN BOUGE
+   (spotlight) mais jamais traversante — sinon le mauve du texte se noie
+   dans l'image (bug de lisibilité constaté sur « Shops »). Blur 3px :
+   la photo derrière est floutée, pas lisible en parasite. */
+.k3d-screen{position:absolute;inset:0;z-index:8;border-radius:14px;display:flex;flex-direction:column;overflow-y:auto;border:1px solid var(--mauve-b2);background:linear-gradient(160deg,rgba(137,49,111,.14),rgba(10,8,17,.88) 42%);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);box-shadow:0 0 0 1px var(--mauve-b2),0 0 34px rgba(216,180,254,.18),inset 0 0 60px rgba(216,180,254,.04);opacity:0;transform:scale(.94);transform-origin:center center;pointer-events:none;transition:opacity .45s cubic-bezier(.22,.61,.36,1),transform .45s cubic-bezier(.22,.61,.36,1)}
+.k3d-screen.on{opacity:1;transform:scale(1);pointer-events:auto}
+/* Réouverture directe depuis la fiche complète : pas de fondu d'entrée */
+.k3d-screen.no-anim{transition:none}
+/* scanlines holographiques (décoratif, très discret sous le verre) */
+.k3d-screen::before{content:'';position:absolute;inset:0;border-radius:14px;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(216,180,254,.025) 0 1px,transparent 1px 4px);mix-blend-mode:overlay}
+/* sous le verre : les lignes restent translucides pour que la photo
+   zoomée reste lisible à travers le hologramme. L'en-tête, lui, doit
+   être OPAQUE : il est sticky - sans fond, le contenu qui défile (photo
+   de la fiche) traverserait le titre (bug de chevauchement constaté). */
+.k3d-screen .kp-head{background:linear-gradient(160deg,rgba(52,24,46,.97),rgba(10,8,17,.99) 42%);border-bottom:1px solid var(--mauve-b)}
+.k3d-screen .kp-row{background:rgba(13,10,24,.72)}
+.k3d-screen .kp-foot a{box-shadow:0 6px 20px rgba(0,0,0,.45)}
+
+/* ── CARTE INTERACTIVE : une vraie carte sur l'affiche du mur ───
+   Leaflet + fond sombre (tuiles CartoDB dark, repli OSM) collé sur la
+   zone « carte » projetée à l'écran (position/size gérés par kiosk3d.js).
+   Un cercle net coloré par (ville, type) + pulse doux (effet jeu vidéo). */
+/* Fond identique aux écrans catégorie (.k3d-screen) : gradient mauve →
+   noir quasi opaque. La carte doit avoir le MÊME fond sombre que les
+   autres catégories (sinon la photo du kiosque transparaît et la croix
+   ✕ flotte sur un fond clair — bug de cohérence signalé). */
+.k3d-map{position:absolute;z-index:7;border-radius:14px;overflow:hidden;border:1px solid var(--mauve-b2);background:linear-gradient(160deg,rgba(137,49,111,.14),rgba(10,8,17,.88) 42%);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 0 0 1px var(--mauve-b2),0 0 34px rgba(216,180,254,.18),inset 0 0 60px rgba(216,180,254,.04);display:flex;flex-direction:column;opacity:0;transform:scale(.94);transition:opacity .45s cubic-bezier(.22,.61,.36,1),transform .45s cubic-bezier(.22,.61,.36,1)}
+.k3d-map.on{opacity:1;transform:scale(1)}
+/* En-tête de carte : même traitement sombre que .kp-head (panneaux 2D et
+   écrans catégorie) — la croix ✕ et le titre reposent sur le fond sombre,
+   jamais sur la photo du kiosque. Gabarit des boutons = celui des écrans. */
+.k3d-map-head{display:flex;align-items:center;gap:.55rem;padding:.55rem .8rem;border-bottom:1px solid var(--mauve-b);background:linear-gradient(160deg,var(--mauve-sub),rgba(16,13,30,.97) 32%)}
+.k3d-map-head span{font-family:Syne,sans-serif;font-weight:700;font-size:.76rem;color:var(--mauve-l);letter-spacing:.02em}
+/* ✕ : strictement le même bouton que sur les écrans (.kp-close, 34px),
+   seul margin-left:auto pour l'aligner à droite dans l'en-tête compact. */
+.k3d-map-head .kp-close{margin-left:auto}
+/* Bouton de thème carte (☾ sombre / ☼ clair) : même hauteur que ✕ pour
+   une rangée homogène, sobre (fond sombre, bord mauve). */
+.k3d-theme{flex-shrink:0;margin-left:auto;width:34px;height:34px;border-radius:10px;border:1px solid var(--mauve-b2);background:rgba(16,13,30,.85);color:var(--mauve-l);font-size:.9rem;line-height:1;cursor:pointer;transition:all .2s}
+.k3d-theme:hover{background:var(--mauve-d);border-color:var(--mauve-b);color:#fff}
+/* Barre de filtres : un bouton par type d'activité (couleur = couleur
+   des markers du type). Click = afficher/masquer le type. */
+.k3d-map-filters{display:flex;flex-wrap:wrap;gap:.35rem;padding:.38rem .7rem;border-bottom:1px solid var(--mauve-b);background:rgba(16,13,30,.55)}
+.k3d-filter{font-family:'Outfit',sans-serif;font-size:.66rem;font-weight:600;color:var(--txt);background:rgba(20,16,36,.75);border:1px solid var(--mauve-b2);border-radius:8px;padding:.26rem .5rem;cursor:pointer;transition:background .2s,border-color .2s,opacity .2s}
+.k3d-filter:hover{background:rgba(137,49,111,.4)}
+.k3d-filter[data-type="musee"]{border-color:rgba(255,205,120,.55)}
+.k3d-filter[data-type="loisir"]{border-color:rgba(126,224,176,.55)}
+.k3d-filter[data-type="pro"]{border-color:rgba(192,192,192,.55)}
+.k3d-filter[data-type="rassemblement"]{border-color:rgba(216,180,254,.55)}
+.k3d-filter.off{opacity:.42;background:rgba(16,13,30,.5);border-color:rgba(120,110,135,.35);color:var(--txt-d)}
+.k3d-map-body{flex:1;min-height:0}
+/* Leaflet aux couleurs du kiosque */
+.k3d-map .leaflet-container{font-family:'Outfit',sans-serif;background:rgba(16,13,30,.9)}
+.k3d-map .leaflet-control-zoom{border:none}
+.k3d-map .leaflet-control-zoom a{background:rgba(16,13,30,.85);color:var(--mauve-l);border:1px solid var(--mauve-b2)}
+.k3d-map .leaflet-control-zoom a:hover{background:rgba(137,49,111,.45);color:#fff;border-color:var(--mauve)}
+.k3d-map .leaflet-control-attribution{background:rgba(9,9,13,.6);color:var(--txt-m);font-size:.55rem}
+.k3d-map .leaflet-control-attribution a{color:var(--mauve-l)}
+/* Marker ville : DISQUE PLEIN dans le divIcon Leaflet — la couleur suit le
+   type d'activité (mauve rassemblements, doré musées, vert loisirs, argent
+   pros). Disque de 18 px cerné d'un fin liseré blanc (contraste net sur le
+   fond sombre de la carte). Sobre : pas de glow, pas de pulsation. Le hover
+   s'agrandit légèrement pour la lisibilité. */
+.k3d-city-icon{background:none;border:none}
+.k3d-city-dot{--dot-fill:#D8B4FE;box-sizing:border-box;display:block;width:18px;height:18px;padding:0;border-radius:50%;background:var(--dot-fill);border:2px solid rgba(255,255,255,.75);cursor:pointer;transition:transform .2s}
+.k3d-city-dot.dot-musee{--dot-fill:#FFCD78}
+.k3d-city-dot.dot-loisir{--dot-fill:#7EE0B0}
+.k3d-city-dot.dot-pro{--dot-fill:#C0C0C0}
+.k3d-city-dot:hover,.k3d-city-dot:focus-visible{transform:scale(1.3)}
+
+/* ── PUCE D'INFOS : événements de la ville cliquée ────────────── */
+.k3d-chip{position:absolute;z-index:8;max-width:min(320px,90%);max-height:62%;border-radius:12px;border:1px solid var(--mauve-b2);background:rgba(13,10,24,.8);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 10px 34px rgba(0,0,0,.5),0 0 20px rgba(216,180,254,.18);opacity:0;transform:translateY(10px) scale(.95);pointer-events:none;transition:opacity .3s cubic-bezier(.22,.61,.36,1),transform .3s cubic-bezier(.34,1.56,.64,1);overflow:auto}
+.k3d-chip.on{opacity:1;transform:translateY(0) scale(1);pointer-events:auto}
+.k3d-chip-head{display:flex;align-items:center;gap:.55rem;padding:.7rem .9rem .55rem}
+/* Point coloré = type d'activité de la puce (même code couleur que la carte) */
+.k3d-chip-dot{flex:none;width:10px;height:10px;border-radius:50%;background:var(--mauve);border:1px solid var(--mauve-l);box-shadow:0 0 5px rgba(216,180,254,.5)}
+.k3d-chip-dot.dot-musee{background:#FFCD78;border-color:#FFE2AE;box-shadow:0 0 5px rgba(255,205,120,.6)}
+.k3d-chip-dot.dot-loisir{background:#7EE0B0;border-color:#B2F4D6;box-shadow:0 0 5px rgba(126,224,176,.6)}
+.k3d-chip-dot.dot-pro{background:#C0C0C0;border-color:#EDEDED;box-shadow:0 0 5px rgba(192,192,192,.6)}
+.k3d-chip-city{font-family:Syne,sans-serif;font-weight:700;font-size:.92rem;color:var(--mauve-l)}
+.k3d-chip-head em{font-size:.68rem;color:var(--txt-d);font-style:normal}
+.k3d-chip-head .kp-close{margin-left:auto;width:28px;height:28px;font-size:.8rem}
+.k3d-chip .kp-list{padding:.35rem .9rem}
+.k3d-chip .kp-row{padding:.4rem .2rem}
+
+/* ── FORMULAIRE « FAIT TA PROPOSITION » : intégré au panneau 2D
+   ET à l'écran holographique 3D (même HTML rendu par kiosk.js).
+   Champs sombres bordés mauve, boutons de type avec état sélectionné,
+   erreur rouge sobre, envoi marron (même gabarit que .kp-foot a). */
+.kp-form{padding:.4rem 1.2rem;display:flex;flex-direction:column;gap:.7rem}
+.kp-prop-ok{display:none;padding:1.6rem 1.2rem;text-align:center;font-family:Syne,sans-serif;font-weight:700;font-size:1rem;color:var(--mauve-l)}
+.kp-prop-ok span{display:block;margin-top:.5rem;font-family:'Outfit',sans-serif;font-weight:400;font-size:.78rem;color:var(--txt-d)}
+.kp-prop-ok.on{display:block}
+.kp-fld{display:flex;flex-direction:column;gap:.3rem}
+.kp-qlabel{font-size:.72rem;font-weight:600;color:var(--silver);letter-spacing:.02em}
+.kp-types{display:flex;gap:.4rem}
+.kp-type{flex:1;font-family:'Outfit',sans-serif;font-size:.72rem;font-weight:600;color:var(--txt);background:rgba(16,13,30,.75);border:1px solid var(--mauve-b2);border-radius:10px;padding:.45rem .3rem;cursor:pointer;transition:background .2s,border-color .2s,box-shadow .2s}
+.kp-type:hover{background:rgba(137,49,111,.35)}
+.kp-type.sel{border-color:var(--mauve);background:rgba(137,49,111,.45);box-shadow:0 0 10px var(--mauve-glow);color:var(--mauve-l)}
+.kp-fld label{font-size:.66rem;font-weight:600;color:var(--txt-d);letter-spacing:.04em}
+.kp-fld input,.kp-fld select,.kp-fld textarea{font-family:'Outfit',sans-serif;font-size:.82rem;color:var(--txt);background:rgba(13,10,24,.8);border:1px solid var(--mauve-b);border-radius:9px;padding:.5rem .65rem;outline:none;transition:border-color .2s}
+.kp-fld input:focus,.kp-fld select:focus,.kp-fld textarea:focus{border-color:var(--mauve)}
+.kp-fld textarea{min-height:64px;resize:vertical}
+.kp-fgrp{display:none;flex-direction:column;gap:.7rem}
+.kp-fgrp.on{display:flex}
+.kp-prop-err{display:none;font-size:.72rem;font-weight:600;color:#fca5a5;background:rgba(220,38,38,.1);border:1px solid rgba(220,38,38,.35);border-radius:9px;padding:.5rem .7rem}
+.kp-prop-err.on{display:block}
+.kp-submit{font-family:'Outfit',sans-serif;font-weight:600;font-size:.85rem;color:var(--silver);background:linear-gradient(135deg,var(--brown-l),var(--brown-d));border:1px solid var(--silver-b);border-radius:10px;padding:.7rem 1.2rem;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.5);transition:transform .2s,box-shadow .2s,opacity .2s}
+.kp-submit:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.6)}
+.kp-submit:disabled{opacity:.6;cursor:default;transform:none;box-shadow:none}
+/* dans l'écran holographique 3D : champs translucides, comme les lignes
+   .kp-row sous le verre (la photo zoomée transparaît derrière) */
+.k3d-screen .kp-form input,.k3d-screen .kp-form select,.k3d-screen .kp-form textarea{background:rgba(13,10,24,.6)}
+.k3d-screen .kp-type{background:rgba(13,10,24,.6)}
+.k3d-screen .kp-type.sel{background:rgba(137,49,111,.5)}
+/* cadre étroit (mobile) : champs compacts via container query */
+@container (max-width:440px){
+  .kp-type{font-size:.62rem;padding:.35rem .2rem}
+  .kp-fld input,.kp-fld select,.kp-fld textarea{font-size:.76rem;padding:.42rem .55rem}
+}
