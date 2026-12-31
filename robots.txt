@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 
-Sitemap: https://clubautomoto247.github.io/clubautomoto247/sitemap.xml
+Sitemap: https://clubautomoto-247.pages.dev/sitemap.xml
